@@ -1,0 +1,28 @@
+version: "3.8"
+
+services:
+  bot:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: taiwan-games-bot
+    restart: unless-stopped
+    environment:
+      - TELEGRAM_BOT_TOKEN=${TELEGRAM_BOT_TOKEN}
+      - GROUP_ID=${GROUP_ID}
+      - CHANNEL_ID=${CHANNEL_ID}
+      - OWNER_ID=${OWNER_ID:-8755009995}
+      - VIP_USER_1=${VIP_USER_1:-vvvip_gmb}
+      - VIP_USER_2=${VIP_USER_2:-KTLL_vip}
+    volumes:
+      - ./data:/app/data
+      - ./logs:/app/logs
+      - ./config:/app/config
+      - ./assets:/app/assets
+      - ./.env:/app/.env:ro
+    networks:
+      - bot-network
+
+networks:
+  bot-network:
+    driver: bridge

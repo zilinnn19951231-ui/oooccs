@@ -1,0 +1,25 @@
+{
+  "button_mappings": [
+    {
+      "callback_data": "my_account",
+      "response_template": "👤 會員資訊\n\n🆔 Telegram ID：{user_id}\n👤 會員帳號：{osc_username}\n💎 會員等級：{level}\n💰 會員餘額：{balance} USDT",
+      "error_template": "❌ 無法讀取會員資訊，請確認帳號綁定狀態。",
+      "description": "👤 我的帳號",
+      "api_endpoint": "/api/user/account"
+    },
+    {
+      "callback_data": "do_signin",
+      "response_template": "🔰 {user_name} 簽到成功！\n📆 {date}\n👛 此次獲得 {points} 點\n⚡ 目前總分 {total_points} 點",
+      "error_template": "❌ 簽到處理失敗，可能您已簽到或系統異常。",
+      "description": "📆 今日簽到",
+      "api_endpoint": "/api/checkin/perform"
+    },
+    {
+      "callback_data": "spin_wheel",
+      "response_template": "🎰 幸運輪盤結果：\n恭喜獲得：{prize}\n剩餘積分：{points}",
+      "error_template": "❌ 轉盤失敗，請確認是否有足夠積分。",
+      "description": "🎲 幸運輪盤",
+      "api_endpoint": "/api/wheel/spin"
+    }
+  ]
+}

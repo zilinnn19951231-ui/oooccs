@@ -1,0 +1,304 @@
+2026-04-30 05:16:01,157 - bot.main - ERROR - 配置錯誤: TOKEN 未設定或仍為預設值
+2026-04-30 05:22:54,462 - bot.services.database - INFO - 資料庫初始化完成，WAL 模式已啟用
+2026-04-30 05:27:14,724 - bot.services.database - INFO - 資料庫初始化完成，WAL 模式已啟用
+2026-04-30 05:27:14,725 - bot.utils.config_loader - ERROR - 讀取預設圖文配置失敗: [Errno 2] No such file or directory: 'C:\\Users\\Administrator\\Documents\\Telegram_PY\\telegram-bot\\bot\\data\\preset.json'
+2026-04-30 12:56:28,527 - bot.services.database - INFO - 資料庫初始化完成，WAL 模式已啟用
+2026-04-30 12:56:28,528 - bot.utils.config_loader - ERROR - 讀取預設圖文配置失敗: [Errno 2] No such file or directory: 'C:\\Users\\Administrator\\Documents\\Telegram_PY\\OSC\\v.01\\bot\\data\\preset.json'
+2026-04-30 13:10:18,622 - bot.services.database - INFO - 資料庫初始化完成，WAL 模式已啟用
+2026-04-30 13:10:18,623 - bot.utils.config_loader - ERROR - 讀取預設圖文配置失敗: [Errno 2] No such file or directory: 'C:\\Users\\Administrator\\Documents\\Telegram_PY\\OSC\\v.01\\bot\\data\\preset.json'
+2026-04-30 13:21:12,670 - bot.services.database - INFO - 資料庫初始化完成，WAL 模式已啟用
+2026-04-30 13:21:12,671 - bot.utils.config_loader - INFO - 預設圖文載入完成，共 3 個話題
+2026-04-30 13:21:12,671 - bot.utils.config_loader - INFO - 按鈕回調映射載入完成，共 0 個
+2026-04-30 13:21:12,672 - bot.utils.config_loader - INFO - 黑名單載入完成，共 0 則
+2026-04-30 13:21:12,672 - bot.services.blacklist_service - INFO - 黑名單資料已重新載入，共 0 則
+2026-04-30 13:21:12,672 - bot.utils.config_loader - ERROR - 讀取廣告輪播配置失敗: 'list' object has no attribute 'get'
+2026-04-30 13:21:12,673 - bot.services.ads - INFO - 廣告資料已重新載入，共 0 則
+2026-04-30 13:21:12,673 - bot.services.ads - INFO - 廣告服務初始化完成，共 0 則廣告，初始索引: 0
+2026-04-30 13:21:12,673 - bot.services.ads - INFO - 廣告索引已載入: 0
+2026-04-30 13:22:26,349 - bot.services.database - INFO - 資料庫初始化完成，WAL 模式已啟用
+2026-04-30 13:22:26,350 - bot.utils.config_loader - INFO - 預設圖文載入完成，共 3 個話題
+2026-04-30 13:22:26,350 - bot.utils.config_loader - INFO - 按鈕回調映射載入完成，共 0 個
+2026-04-30 13:22:26,350 - bot.utils.config_loader - INFO - 黑名單載入完成，共 0 則
+2026-04-30 13:22:26,351 - bot.services.blacklist_service - INFO - 黑名單資料已重新載入，共 0 則
+2026-04-30 13:22:26,351 - bot.utils.config_loader - ERROR - 讀取廣告輪播配置失敗: 'list' object has no attribute 'get'
+2026-04-30 13:22:26,351 - bot.services.ads - INFO - 廣告資料已重新載入，共 0 則
+2026-04-30 13:22:26,351 - bot.services.ads - INFO - 廣告服務初始化完成，共 0 則廣告，初始索引: 0
+2026-04-30 13:22:26,352 - bot.services.ads - INFO - 廣告索引已載入: 0
+2026-04-30 13:22:26,352 - bot.utils.config_loader - INFO - 使用預設獎品配置
+2026-04-30 13:22:26,353 - bot.services.wheel - WARNING - 獎品機率總和為 99.0%，不等於 100%
+2026-04-30 13:22:26,353 - bot.services.wheel - WARNING - 獎品機率總和為 99.0%，不等於 100%
+2026-04-30 13:22:26,353 - bot.services.wheel - INFO - 獎品配置已重新載入
+2026-04-30 13:22:26,353 - bot.main - INFO - 所有服務初始化完成
+2026-04-30 13:22:26,353 - bot.main - INFO - 功能設定已載入: {'log_filter': True, 'hourly_ads': True, 'checkin': True, 'scheduled_greeting': True, 'auto_startup_ad': True, 'auto_startup_messages': True, 'blacklist_query': True, 'delete_commands': True}
+2026-04-30 13:22:26,570 - web.app - INFO - 🌐 Web 管理後台已啟動: http://0.0.0.0:8080
+2026-04-30 13:22:26,570 - bot.main - INFO - 🌐 Web 管理後台已啟動: http://0.0.0.0:8080
+2026-04-30 13:22:26,571 - bot.main - INFO - 注册指令处理器...
+2026-04-30 13:22:26,571 - bot.main - INFO - 指令处理器注册完成
+2026-04-30 13:22:26,572 - bot.main - INFO - 所有處理器已註冊完成
+2026-04-30 13:22:26,590 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://192.168.110.207:8080
+2026-04-30 13:22:26,591 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-04-30 13:22:55,167 - bot.services.database - INFO - 資料庫初始化完成，WAL 模式已啟用
+2026-04-30 13:22:55,168 - bot.utils.config_loader - INFO - 預設圖文載入完成，共 3 個話題
+2026-04-30 13:22:55,168 - bot.utils.config_loader - INFO - 按鈕回調映射載入完成，共 0 個
+2026-04-30 13:22:55,169 - bot.utils.config_loader - INFO - 黑名單載入完成，共 0 則
+2026-04-30 13:22:55,169 - bot.services.blacklist_service - INFO - 黑名單資料已重新載入，共 0 則
+2026-04-30 13:22:55,170 - bot.utils.config_loader - INFO - 廣告輪播載入完成，共 1 則廣告
+2026-04-30 13:22:55,170 - bot.services.ads - INFO - 廣告資料已重新載入，共 1 則
+2026-04-30 13:22:55,170 - bot.services.ads - INFO - 廣告服務初始化完成，共 1 則廣告，初始索引: 0
+2026-04-30 13:22:55,171 - bot.services.ads - INFO - 廣告索引已載入: 0
+2026-04-30 13:22:55,171 - bot.utils.config_loader - INFO - 使用預設獎品配置
+2026-04-30 13:22:55,172 - bot.services.wheel - WARNING - 獎品機率總和為 99.0%，不等於 100%
+2026-04-30 13:22:55,172 - bot.services.wheel - WARNING - 獎品機率總和為 99.0%，不等於 100%
+2026-04-30 13:22:55,172 - bot.services.wheel - INFO - 獎品配置已重新載入
+2026-04-30 13:22:55,172 - bot.main - INFO - 所有服務初始化完成
+2026-04-30 13:22:55,172 - bot.main - INFO - 功能設定已載入: {'log_filter': True, 'hourly_ads': True, 'checkin': True, 'scheduled_greeting': True, 'auto_startup_ad': True, 'auto_startup_messages': True, 'blacklist_query': True, 'delete_commands': True}
+2026-04-30 13:22:55,288 - web.app - INFO - 🌐 Web 管理後台已啟動: http://0.0.0.0:8080
+2026-04-30 13:22:55,288 - bot.main - INFO - 🌐 Web 管理後台已啟動: http://0.0.0.0:8080
+2026-04-30 13:22:55,289 - bot.main - INFO - 注册指令处理器...
+2026-04-30 13:22:55,289 - bot.main - INFO - 指令处理器注册完成
+2026-04-30 13:22:55,290 - bot.main - INFO - 所有處理器已註冊完成
+2026-04-30 13:22:55,305 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://192.168.110.207:8080
+2026-04-30 13:22:55,306 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-04-30 13:23:46,620 - bot.services.database - INFO - 資料庫初始化完成，WAL 模式已啟用
+2026-04-30 13:23:46,620 - bot.utils.config_loader - INFO - 預設圖文載入完成，共 3 個話題
+2026-04-30 13:23:46,621 - bot.utils.config_loader - INFO - 按鈕回調映射載入完成，共 0 個
+2026-04-30 13:23:46,622 - bot.utils.config_loader - INFO - 黑名單載入完成，共 0 則
+2026-04-30 13:23:46,622 - bot.services.blacklist_service - INFO - 黑名單資料已重新載入，共 0 則
+2026-04-30 13:23:46,622 - bot.utils.config_loader - INFO - 廣告輪播載入完成，共 1 則廣告
+2026-04-30 13:23:46,622 - bot.services.ads - INFO - 廣告資料已重新載入，共 1 則
+2026-04-30 13:23:46,622 - bot.services.ads - INFO - 廣告服務初始化完成，共 1 則廣告，初始索引: 0
+2026-04-30 13:23:46,623 - bot.services.ads - INFO - 廣告索引已載入: 0
+2026-04-30 13:23:46,624 - bot.utils.config_loader - INFO - 使用預設獎品配置
+2026-04-30 13:23:46,624 - bot.services.wheel - WARNING - 獎品機率總和為 99.0%，不等於 100%
+2026-04-30 13:23:46,624 - bot.services.wheel - WARNING - 獎品機率總和為 99.0%，不等於 100%
+2026-04-30 13:23:46,624 - bot.services.wheel - INFO - 獎品配置已重新載入
+2026-04-30 13:23:46,624 - bot.main - INFO - 所有服務初始化完成
+2026-04-30 13:23:46,624 - bot.main - INFO - 功能設定已載入: {'log_filter': True, 'hourly_ads': True, 'checkin': True, 'scheduled_greeting': True, 'auto_startup_ad': True, 'auto_startup_messages': True, 'blacklist_query': True, 'delete_commands': True}
+2026-04-30 13:23:46,819 - web.app - INFO - 🌐 Web 管理後台已啟動: http://0.0.0.0:8080
+2026-04-30 13:23:46,820 - bot.main - INFO - 🌐 Web 管理後台已啟動: http://0.0.0.0:8080
+2026-04-30 13:23:46,820 - bot.main - INFO - 注册指令处理器...
+2026-04-30 13:23:46,820 - bot.main - INFO - 指令处理器注册完成
+2026-04-30 13:23:46,821 - bot.main - INFO - 所有處理器已註冊完成
+2026-04-30 13:23:46,831 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://192.168.110.207:8080
+2026-04-30 13:23:46,831 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-04-30 13:24:58,751 - bot.services.database - INFO - 資料庫初始化完成，WAL 模式已啟用
+2026-04-30 13:24:58,752 - bot.utils.config_loader - INFO - 預設圖文載入完成，共 3 個話題
+2026-04-30 13:24:58,753 - bot.utils.config_loader - INFO - 按鈕回調映射載入完成，共 0 個
+2026-04-30 13:24:58,753 - bot.utils.config_loader - INFO - 黑名單載入完成，共 0 則
+2026-04-30 13:24:58,753 - bot.services.blacklist_service - INFO - 黑名單資料已重新載入，共 0 則
+2026-04-30 13:24:58,754 - bot.utils.config_loader - INFO - 廣告輪播載入完成，共 1 則廣告
+2026-04-30 13:24:58,754 - bot.services.ads - INFO - 廣告資料已重新載入，共 1 則
+2026-04-30 13:24:58,754 - bot.services.ads - INFO - 廣告服務初始化完成，共 1 則廣告，初始索引: 0
+2026-04-30 13:24:58,754 - bot.services.ads - INFO - 廣告索引已載入: 0
+2026-04-30 13:24:58,755 - bot.utils.config_loader - INFO - 使用預設獎品配置
+2026-04-30 13:24:58,755 - bot.services.wheel - WARNING - 獎品機率總和為 99.0%，不等於 100%
+2026-04-30 13:24:58,755 - bot.services.wheel - WARNING - 獎品機率總和為 99.0%，不等於 100%
+2026-04-30 13:24:58,755 - bot.services.wheel - INFO - 獎品配置已重新載入
+2026-04-30 13:24:58,756 - bot.main - INFO - 所有服務初始化完成
+2026-04-30 13:24:58,756 - bot.main - INFO - 功能設定已載入: {'log_filter': True, 'hourly_ads': True, 'checkin': True, 'scheduled_greeting': True, 'auto_startup_ad': True, 'auto_startup_messages': True, 'blacklist_query': True, 'delete_commands': True}
+2026-04-30 13:24:58,874 - web.app - INFO - 🌐 Web 管理後台已啟動: http://0.0.0.0:8080
+2026-04-30 13:24:58,875 - bot.main - INFO - 🌐 Web 管理後台已啟動: http://0.0.0.0:8080
+2026-04-30 13:24:58,875 - bot.main - INFO - 注册指令处理器...
+2026-04-30 13:24:58,875 - bot.main - INFO - 指令处理器注册完成
+2026-04-30 13:24:58,876 - bot.main - INFO - 所有處理器已註冊完成
+2026-04-30 13:24:58,885 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://192.168.110.207:8080
+2026-04-30 13:24:58,886 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-04-30 13:24:58,937 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-04-30 13:24:58,937 - bot.main - INFO - 排程任务新增：廣告輪播 (每小時整點)
+2026-04-30 13:24:58,938 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-04-30 13:24:58,938 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-04-30 13:24:58,938 - bot.main - INFO - 排程任务新增：自動問候 (14:50 / 15:30)
+2026-04-30 13:24:58,938 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-04-30 13:24:58,938 - bot.main - INFO - 排程任务新增：重置簽到狀態 (00:00)
+2026-04-30 13:24:58,939 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-04-30 13:24:58,939 - apscheduler.scheduler - INFO - Added job "AdService.send_ad" to job store "default"
+2026-04-30 13:24:58,939 - apscheduler.scheduler - INFO - Added job "scheduled_checkin_first_ask" to job store "default"
+2026-04-30 13:24:58,940 - apscheduler.scheduler - INFO - Added job "scheduled_checkin_second_ask" to job store "default"
+2026-04-30 13:24:58,940 - apscheduler.scheduler - INFO - Added job "reset_checkin_response" to job store "default"
+2026-04-30 13:24:58,940 - apscheduler.scheduler - INFO - Added job "activity_reminder" to job store "default"
+2026-04-30 13:24:58,940 - apscheduler.scheduler - INFO - Scheduler started
+2026-04-30 13:24:58,940 - bot.main - INFO - 排程器已啟動:
+  - 廣告輪播：✅ 每小時 0 分
+  - Check-in 第一次詢問：✅ 14:50
+  - Check-in 第二次詢問：✅ 15:30
+  - 活動提醒：✅ 19:45
+  - 重置狀態：✅ 00:00
+2026-04-30 13:24:59,721 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8655512341:AAG-O1pEwaAIDdrFn4YxPLlFtavgWFDNqzE/sendMessage "HTTP/1.1 200 OK"
+2026-04-30 13:24:59,722 - bot.services.ads - INFO - 準備發送廣告 #0, ID: 1, 目標: chat=-1003709004584, thread=1
+2026-04-30 13:24:59,722 - bot.services.ads - ERROR - 發送廣告失敗: 'Settings' object has no attribute 'ASSETS_DIR'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Documents\Telegram_PY\OSC\v.01\bot\services\ads.py", line 123, in send_ad
+    resolved_path = resolve_image_path(image_path)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\Documents\Telegram_PY\OSC\v.01\bot\utils\helpers.py", line 198, in resolve_image_path
+    assets = settings.ASSETS_DIR / image_path
+             ^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Settings' object has no attribute 'ASSETS_DIR'
+2026-04-30 13:24:59,723 - bot.main - INFO - 開機廣告已發送
+2026-04-30 13:24:59,724 - bot.main - ERROR - [開機] 發送話題 1 失敗: name 'json' is not defined
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Documents\Telegram_PY\OSC\v.01\bot\main.py", line 154, in send_startup_messages
+    data = json.load(f)
+           ^^^^
+NameError: name 'json' is not defined
+2026-04-30 13:24:59,725 - bot.main - ERROR - [開機] 發送話題 2 失敗: name 'json' is not defined
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Documents\Telegram_PY\OSC\v.01\bot\main.py", line 154, in send_startup_messages
+    data = json.load(f)
+           ^^^^
+NameError: name 'json' is not defined
+2026-04-30 13:24:59,725 - bot.main - ERROR - [開機] 發送話題 3 失敗: name 'json' is not defined
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Documents\Telegram_PY\OSC\v.01\bot\main.py", line 154, in send_startup_messages
+    data = json.load(f)
+           ^^^^
+NameError: name 'json' is not defined
+2026-04-30 13:24:59,725 - bot.main - WARNING - [開機] 話題 博彩版(4) 配置文件不存在: C:\Users\Administrator\Documents\Telegram_PY\OSC\v.01\bot\data\gamble.json
+2026-04-30 13:24:59,726 - bot.main - WARNING - [開機] 話題 骰子版(5) 配置文件不存在: C:\Users\Administrator\Documents\Telegram_PY\OSC\v.01\bot\data\dice.json
+2026-04-30 13:24:59,726 - bot.main - INFO - 所有話題初始化消息已發送
+2026-04-30 13:25:00,250 - bot.utils.config_loader - INFO - 預設圖文載入完成，共 3 個話題
+2026-04-30 13:25:00,250 - bot.utils.config_loader - INFO - 按鈕回調映射載入完成，共 0 個
+2026-04-30 13:25:00,251 - bot.utils.config_loader - INFO - 黑名單載入完成，共 0 則
+2026-04-30 13:25:00,251 - bot.services.blacklist_service - INFO - 黑名單資料已重新載入，共 0 則
+2026-04-30 13:25:00,251 - bot.utils.config_loader - INFO - 廣告輪播載入完成，共 1 則廣告
+2026-04-30 13:25:00,251 - bot.services.ads - INFO - 廣告資料已重新載入，共 1 則
+2026-04-30 13:25:00,252 - bot.services.ads - INFO - 廣告服務初始化完成，共 1 則廣告，初始索引: 0
+2026-04-30 13:25:00,252 - bot.services.ads - INFO - 廣告索引已載入: 0
+2026-04-30 13:25:00,253 - bot.utils.config_loader - INFO - 使用預設獎品配置
+2026-04-30 13:25:00,253 - bot.services.wheel - WARNING - 獎品機率總和為 99.0%，不等於 100%
+2026-04-30 13:25:00,253 - bot.services.wheel - INFO - 獎品配置已重新載入
+2026-04-30 13:25:00,254 - bot.main - INFO - 所有服務初始化完成
+2026-04-30 13:25:00,254 - bot.main - INFO - 注册指令处理器...
+2026-04-30 13:25:00,254 - bot.main - INFO - 指令处理器注册完成
+2026-04-30 13:25:00,254 - bot.main - INFO - 所有處理器已註冊完成
+2026-04-30 13:25:01,027 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8655512341:AAG-O1pEwaAIDdrFn4YxPLlFtavgWFDNqzE/sendMessage "HTTP/1.1 200 OK"
+2026-04-30 13:25:01,028 - bot.services.ads - INFO - 準備發送廣告 #0, ID: 1, 目標: chat=-1003709004584, thread=1
+2026-04-30 13:25:01,028 - bot.services.ads - ERROR - 發送廣告失敗: 'Settings' object has no attribute 'ASSETS_DIR'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\Documents\Telegram_PY\OSC\v.01\bot\services\ads.py", line 123, in send_ad
+    resolved_path = resolve_image_path(image_path)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\Documents\Telegram_PY\OSC\v.01\bot\utils\helpers.py", line 198, in resolve_image_path
+    assets = settings.ASSETS_DIR / image_path
+             ^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Settings' object has no attribute 'ASSETS_DIR'
+2026-04-30 13:25:01,029 - bot.main - INFO - 開機廣告已發送
+2026-04-30 13:25:01,240 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8655512341:AAG-O1pEwaAIDdrFn4YxPLlFtavgWFDNqzE/getMe "HTTP/1.1 200 OK"
+2026-04-30 13:25:01,434 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8655512341:AAG-O1pEwaAIDdrFn4YxPLlFtavgWFDNqzE/deleteWebhook "HTTP/1.1 200 OK"
+2026-04-30 13:25:01,436 - apscheduler.scheduler - INFO - Scheduler started
+2026-04-30 13:25:01,436 - telegram.ext.Application - INFO - Application started
+2026-04-30 13:25:12,009 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8655512341:AAG-O1pEwaAIDdrFn4YxPLlFtavgWFDNqzE/getUpdates "HTTP/1.1 200 OK"
+2026-04-30 13:25:20,942 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8655512341:AAG-O1pEwaAIDdrFn4YxPLlFtavgWFDNqzE/getUpdates "HTTP/1.1 200 OK"
+2026-04-30 13:25:20,946 - bot.handlers.commands - INFO - [adsup] 管理員 初玖 SMS 🔰 編程 | 接碼 | 安全 | 客製（轉帳先通話確認）(8495356432) 觸發指令，聊天室: -1003709004584, 消息对象存在: True
+2026-04-30 13:25:21,939 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8655512341:AAG-O1pEwaAIDdrFn4YxPLlFtavgWFDNqzE/deleteMessage "HTTP/1.1 200 OK"
+2026-04-30 13:25:21,941 - bot.handlers.commands - INFO - [adsup] 已删除指令消息
+2026-04-30 13:25:21,942 - bot.main - ERROR - 更新 Update(message=Message(channel_chat_created=False, chat=Chat(id=-1003709004584, is_forum=True, title='没钱没关系，哥做台水养妳3.0', type=<ChatType.SUPERGROUP>, username='KTLL_vip_1'), date=datetime.datetime(2026, 4, 30, 5, 25, 51, tzinfo=<UTC>), delete_chat_photo=False, entities=(MessageEntity(length=17, offset=0, type=<MessageEntityType.BOT_COMMAND>),), from_user=User(first_name='初玖 SMS 🔰 編程 | 接碼 | 安全 | 客製（轉帳先通話確認）', id=8495356432, is_bot=False, is_premium=True, language_code='zh-hant', username='Seven_7o7'), group_chat_created=False, has_protected_content=True, is_topic_message=True, message_id=298060, message_thread_id=295149, reply_to_message=Message(channel_chat_created=False, chat=Chat(id=-1003709004584, is_forum=True, title='没钱没关系，哥做台水养妳3.0', type=<ChatType.SUPERGROUP>, username='KTLL_vip_1'), date=datetime.datetime(2026, 4, 29, 9, 36, 44, tzinfo=<UTC>), delete_chat_photo=False, forum_topic_created=ForumTopicCreated(icon_color=13338331, icon_custom_emoji_id='6264910898792504259', name='簽到版'), from_user=User(first_name='初玖 SMS 🔰 編程 | 接碼 | 安全 | 客製（轉帳先通話確認）', id=8495356432, is_bot=False, is_premium=True, language_code='zh-hant', username='Seven_7o7'), group_chat_created=False, has_protected_content=True, is_topic_message=True, message_id=295149, message_thread_id=295149, supergroup_chat_created=False), supergroup_chat_created=False, text='/adsup@KooTinLBoT'), update_id=90535703) 導致錯誤: 'Settings' object has no attribute 'is_admin'
+2026-04-30 13:25:21,942 - bot.main - ERROR - 詳細錯誤資訊:
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\telegram\ext\_application.py", line 1234, in process_update
+    await coroutine
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\telegram\ext\_basehandler.py", line 157, in handle_update
+    return await self.callback(update, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\Documents\Telegram_PY\OSC\v.01\bot\handlers\commands.py", line 482, in adsup_command
+    if not settings.is_admin(user.id):
+           ^^^^^^^^^^^^^^^^^
+AttributeError: 'Settings' object has no attribute 'is_admin'
+2026-04-30 13:25:32,166 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8655512341:AAG-O1pEwaAIDdrFn4YxPLlFtavgWFDNqzE/getUpdates "HTTP/1.1 200 OK"
+2026-04-30 13:25:43,367 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8655512341:AAG-O1pEwaAIDdrFn4YxPLlFtavgWFDNqzE/getUpdates "HTTP/1.1 200 OK"
+2026-04-30 13:25:47,998 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8655512341:AAG-O1pEwaAIDdrFn4YxPLlFtavgWFDNqzE/getUpdates "HTTP/1.1 200 OK"
+2026-04-30 13:25:47,999 - bot.handlers.commands - INFO - [adsup] 管理員 初玖 SMS 🔰 編程 | 接碼 | 安全 | 客製（轉帳先通話確認）(8495356432) 觸發指令，聊天室: -1003709004584, 消息对象存在: True
+2026-04-30 13:25:49,017 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8655512341:AAG-O1pEwaAIDdrFn4YxPLlFtavgWFDNqzE/deleteMessage "HTTP/1.1 200 OK"
+2026-04-30 13:25:49,017 - bot.handlers.commands - INFO - [adsup] 已删除指令消息
+2026-04-30 13:25:49,018 - bot.main - ERROR - 更新 Update(message=Message(channel_chat_created=False, chat=Chat(id=-1003709004584, is_forum=True, title='没钱没关系，哥做台水养妳3.0', type=<ChatType.SUPERGROUP>, username='KTLL_vip_1'), date=datetime.datetime(2026, 4, 30, 5, 26, 18, tzinfo=<UTC>), delete_chat_photo=False, entities=(MessageEntity(length=17, offset=0, type=<MessageEntityType.BOT_COMMAND>),), from_user=User(first_name='初玖 SMS 🔰 編程 | 接碼 | 安全 | 客製（轉帳先通話確認）', id=8495356432, is_bot=False, is_premium=True, language_code='zh-hant', username='Seven_7o7'), group_chat_created=False, has_protected_content=True, is_topic_message=True, message_id=298061, message_thread_id=295149, reply_to_message=Message(channel_chat_created=False, chat=Chat(id=-1003709004584, is_forum=True, title='没钱没关系，哥做台水养妳3.0', type=<ChatType.SUPERGROUP>, username='KTLL_vip_1'), date=datetime.datetime(2026, 4, 29, 9, 36, 44, tzinfo=<UTC>), delete_chat_photo=False, forum_topic_created=ForumTopicCreated(icon_color=13338331, icon_custom_emoji_id='6264910898792504259', name='簽到版'), from_user=User(first_name='初玖 SMS 🔰 編程 | 接碼 | 安全 | 客製（轉帳先通話確認）', id=8495356432, is_bot=False, is_premium=True, language_code='zh-hant', username='Seven_7o7'), group_chat_created=False, has_protected_content=True, is_topic_message=True, message_id=295149, message_thread_id=295149, supergroup_chat_created=False), supergroup_chat_created=False, text='/adsup@KooTinLBoT'), update_id=90535704) 導致錯誤: 'Settings' object has no attribute 'is_admin'
+2026-04-30 13:25:49,018 - bot.main - ERROR - 詳細錯誤資訊:
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\telegram\ext\_application.py", line 1234, in process_update
+    await coroutine
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\telegram\ext\_basehandler.py", line 157, in handle_update
+    return await self.callback(update, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\Documents\Telegram_PY\OSC\v.01\bot\handlers\commands.py", line 482, in adsup_command
+    if not settings.is_admin(user.id):
+           ^^^^^^^^^^^^^^^^^
+AttributeError: 'Settings' object has no attribute 'is_admin'
+2026-04-30 13:25:59,202 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8655512341:AAG-O1pEwaAIDdrFn4YxPLlFtavgWFDNqzE/getUpdates "HTTP/1.1 200 OK"
+2026-04-30 13:26:10,395 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8655512341:AAG-O1pEwaAIDdrFn4YxPLlFtavgWFDNqzE/getUpdates "HTTP/1.1 200 OK"
+2026-04-30 13:26:21,603 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8655512341:AAG-O1pEwaAIDdrFn4YxPLlFtavgWFDNqzE/getUpdates "HTTP/1.1 200 OK"
+2026-04-30 13:26:32,815 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8655512341:AAG-O1pEwaAIDdrFn4YxPLlFtavgWFDNqzE/getUpdates "HTTP/1.1 200 OK"
+2026-04-30 13:26:44,019 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8655512341:AAG-O1pEwaAIDdrFn4YxPLlFtavgWFDNqzE/getUpdates "HTTP/1.1 200 OK"
+2026-04-30 13:26:55,219 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8655512341:AAG-O1pEwaAIDdrFn4YxPLlFtavgWFDNqzE/getUpdates "HTTP/1.1 200 OK"
+2026-04-30 13:27:06,415 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8655512341:AAG-O1pEwaAIDdrFn4YxPLlFtavgWFDNqzE/getUpdates "HTTP/1.1 200 OK"
+2026-04-30 13:27:17,610 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8655512341:AAG-O1pEwaAIDdrFn4YxPLlFtavgWFDNqzE/getUpdates "HTTP/1.1 200 OK"
+2026-04-30 13:27:28,809 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8655512341:AAG-O1pEwaAIDdrFn4YxPLlFtavgWFDNqzE/getUpdates "HTTP/1.1 200 OK"
+2026-04-30 13:27:40,011 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8655512341:AAG-O1pEwaAIDdrFn4YxPLlFtavgWFDNqzE/getUpdates "HTTP/1.1 200 OK"
+2026-04-30 13:27:51,214 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8655512341:AAG-O1pEwaAIDdrFn4YxPLlFtavgWFDNqzE/getUpdates "HTTP/1.1 200 OK"
+2026-04-30 13:28:02,419 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8655512341:AAG-O1pEwaAIDdrFn4YxPLlFtavgWFDNqzE/getUpdates "HTTP/1.1 200 OK"
+2026-04-30 13:28:13,626 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8655512341:AAG-O1pEwaAIDdrFn4YxPLlFtavgWFDNqzE/getUpdates "HTTP/1.1 200 OK"
+2026-04-30 13:28:24,827 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8655512341:AAG-O1pEwaAIDdrFn4YxPLlFtavgWFDNqzE/getUpdates "HTTP/1.1 200 OK"
+2026-04-30 13:28:36,028 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8655512341:AAG-O1pEwaAIDdrFn4YxPLlFtavgWFDNqzE/getUpdates "HTTP/1.1 200 OK"
+2026-04-30 13:28:47,221 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8655512341:AAG-O1pEwaAIDdrFn4YxPLlFtavgWFDNqzE/getUpdates "HTTP/1.1 200 OK"
+2026-04-30 13:28:58,418 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8655512341:AAG-O1pEwaAIDdrFn4YxPLlFtavgWFDNqzE/getUpdates "HTTP/1.1 200 OK"
+2026-04-30 13:29:09,611 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8655512341:AAG-O1pEwaAIDdrFn4YxPLlFtavgWFDNqzE/getUpdates "HTTP/1.1 200 OK"
+2026-04-30 13:29:20,808 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8655512341:AAG-O1pEwaAIDdrFn4YxPLlFtavgWFDNqzE/getUpdates "HTTP/1.1 200 OK"
+2026-04-30 13:29:32,002 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8655512341:AAG-O1pEwaAIDdrFn4YxPLlFtavgWFDNqzE/getUpdates "HTTP/1.1 200 OK"
+2026-04-30 13:29:43,188 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8655512341:AAG-O1pEwaAIDdrFn4YxPLlFtavgWFDNqzE/getUpdates "HTTP/1.1 200 OK"
+2026-04-30 13:29:54,388 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8655512341:AAG-O1pEwaAIDdrFn4YxPLlFtavgWFDNqzE/getUpdates "HTTP/1.1 200 OK"
+2026-04-30 13:30:05,584 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8655512341:AAG-O1pEwaAIDdrFn4YxPLlFtavgWFDNqzE/getUpdates "HTTP/1.1 200 OK"
+2026-04-30 13:30:11,531 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8655512341:AAG-O1pEwaAIDdrFn4YxPLlFtavgWFDNqzE/getUpdates "HTTP/1.1 200 OK"
+2026-04-30 13:30:11,532 - bot.utils.message_logger - INFO - 📥 [接收-TEXT] | 用戶=8733456977(无归) | 聊天室=-1003709004584(supergroup) | 訊息ID=298062 | 文字='操雞巴' | 回覆於=296967
+2026-04-30 13:30:22,735 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8655512341:AAG-O1pEwaAIDdrFn4YxPLlFtavgWFDNqzE/getUpdates "HTTP/1.1 200 OK"
+2026-04-30 13:30:30,534 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8655512341:AAG-O1pEwaAIDdrFn4YxPLlFtavgWFDNqzE/getUpdates "HTTP/1.1 200 OK"
+2026-04-30 13:30:30,535 - bot.utils.message_logger - INFO - 📥 [接收-TEXT] | 用戶=8733456977(无归) | 聊天室=-1003709004584(supergroup) | 訊息ID=298063 | 文字='因為操他媽的' | 回覆於=296974
+2026-04-30 13:30:41,730 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8655512341:AAG-O1pEwaAIDdrFn4YxPLlFtavgWFDNqzE/getUpdates "HTTP/1.1 200 OK"
+2026-04-30 13:30:52,927 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8655512341:AAG-O1pEwaAIDdrFn4YxPLlFtavgWFDNqzE/getUpdates "HTTP/1.1 200 OK"
+2026-04-30 13:31:04,135 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8655512341:AAG-O1pEwaAIDdrFn4YxPLlFtavgWFDNqzE/getUpdates "HTTP/1.1 200 OK"
+2026-04-30 13:31:15,333 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8655512341:AAG-O1pEwaAIDdrFn4YxPLlFtavgWFDNqzE/getUpdates "HTTP/1.1 200 OK"
+2026-04-30 13:31:26,527 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8655512341:AAG-O1pEwaAIDdrFn4YxPLlFtavgWFDNqzE/getUpdates "HTTP/1.1 200 OK"
+2026-04-30 13:31:37,735 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8655512341:AAG-O1pEwaAIDdrFn4YxPLlFtavgWFDNqzE/getUpdates "HTTP/1.1 200 OK"
+2026-04-30 13:31:48,937 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8655512341:AAG-O1pEwaAIDdrFn4YxPLlFtavgWFDNqzE/getUpdates "HTTP/1.1 200 OK"
+2026-04-30 13:32:00,153 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8655512341:AAG-O1pEwaAIDdrFn4YxPLlFtavgWFDNqzE/getUpdates "HTTP/1.1 200 OK"
+2026-04-30 13:32:11,349 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8655512341:AAG-O1pEwaAIDdrFn4YxPLlFtavgWFDNqzE/getUpdates "HTTP/1.1 200 OK"
+2026-04-30 13:32:22,560 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8655512341:AAG-O1pEwaAIDdrFn4YxPLlFtavgWFDNqzE/getUpdates "HTTP/1.1 200 OK"
+2026-04-30 13:32:33,755 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8655512341:AAG-O1pEwaAIDdrFn4YxPLlFtavgWFDNqzE/getUpdates "HTTP/1.1 200 OK"
+2026-04-30 13:32:44,948 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8655512341:AAG-O1pEwaAIDdrFn4YxPLlFtavgWFDNqzE/getUpdates "HTTP/1.1 200 OK"
+2026-04-30 13:32:56,143 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8655512341:AAG-O1pEwaAIDdrFn4YxPLlFtavgWFDNqzE/getUpdates "HTTP/1.1 200 OK"
+2026-04-30 13:32:59,253 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8655512341:AAG-O1pEwaAIDdrFn4YxPLlFtavgWFDNqzE/getUpdates "HTTP/1.1 200 OK"
+2026-04-30 13:32:59,254 - bot.utils.message_logger - INFO - 📥 [接收-TEXT] | 用戶=8093190046(米阿) | 聊天室=-1003709004584(supergroup) | 訊息ID=298064 | 文字='好了好了' | 回覆於=298033
+2026-04-30 13:33:10,451 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8655512341:AAG-O1pEwaAIDdrFn4YxPLlFtavgWFDNqzE/getUpdates "HTTP/1.1 200 OK"
+2026-04-30 13:33:21,655 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8655512341:AAG-O1pEwaAIDdrFn4YxPLlFtavgWFDNqzE/getUpdates "HTTP/1.1 200 OK"
+2026-04-30 13:33:24,074 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8655512341:AAG-O1pEwaAIDdrFn4YxPLlFtavgWFDNqzE/getUpdates "HTTP/1.1 200 OK"
+2026-04-30 13:33:24,075 - bot.utils.message_logger - INFO - 📥 [接收-TEXT] | 用戶=8303986030(里维（资金往来语音确认）) | 聊天室=-1003709004584(supergroup) | 訊息ID=298065 | 文字='因為' | 回覆於=295147
+2026-04-30 13:33:26,359 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8655512341:AAG-O1pEwaAIDdrFn4YxPLlFtavgWFDNqzE/getUpdates "HTTP/1.1 200 OK"
+2026-04-30 13:33:26,360 - bot.utils.message_logger - INFO - 📥 [接收-TEXT] | 用戶=8093190046(米阿) | 聊天室=-1003709004584(supergroup) | 訊息ID=298066 | 文字='哈哈哈' | 回覆於=298063
+2026-04-30 13:33:32,044 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8655512341:AAG-O1pEwaAIDdrFn4YxPLlFtavgWFDNqzE/getUpdates "HTTP/1.1 200 OK"
+2026-04-30 13:33:32,045 - bot.utils.message_logger - INFO - 📥 [接收-STICKER] | 用戶=8303986030(里维（资金往来语音确认）) | 聊天室=-1003709004584(supergroup) | 訊息ID=298067 | 回覆於=295147
+2026-04-30 13:33:38,689 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8655512341:AAG-O1pEwaAIDdrFn4YxPLlFtavgWFDNqzE/getUpdates "HTTP/1.1 200 OK"
+2026-04-30 13:33:38,690 - bot.utils.message_logger - INFO - 📥 [接收-TEXT] | 用戶=8733456977(无归) | 聊天室=-1003709004584(supergroup) | 訊息ID=298068 | 文字='我是真的嘎到' | 回覆於=295147
+2026-04-30 13:33:49,909 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8655512341:AAG-O1pEwaAIDdrFn4YxPLlFtavgWFDNqzE/getUpdates "HTTP/1.1 200 OK"
+2026-04-30 13:33:51,289 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8655512341:AAG-O1pEwaAIDdrFn4YxPLlFtavgWFDNqzE/getUpdates "HTTP/1.1 200 OK"
+2026-04-30 13:33:51,291 - bot.utils.message_logger - INFO - 📥 [接收-STICKER] | 用戶=8733456977(无归) | 聊天室=-1003709004584(supergroup) | 訊息ID=298069 | 回覆於=295147
+2026-04-30 13:33:53,249 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8655512341:AAG-O1pEwaAIDdrFn4YxPLlFtavgWFDNqzE/getUpdates "HTTP/1.1 200 OK"
+2026-04-30 13:33:53,251 - bot.utils.message_logger - INFO - 📥 [接收-STICKER] | 用戶=8733456977(无归) | 聊天室=-1003709004584(supergroup) | 訊息ID=298070 | 回覆於=295147
+2026-04-30 13:34:04,445 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8655512341:AAG-O1pEwaAIDdrFn4YxPLlFtavgWFDNqzE/getUpdates "HTTP/1.1 200 OK"
+2026-04-30 13:34:08,836 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8655512341:AAG-O1pEwaAIDdrFn4YxPLlFtavgWFDNqzE/getUpdates "HTTP/1.1 200 OK"
+2026-04-30 13:34:08,837 - bot.utils.message_logger - INFO - 📥 [接收-STICKER] | 用戶=8303986030(里维（资金往来语音确认）) | 聊天室=-1003709004584(supergroup) | 訊息ID=298071 | 回覆於=295147
+2026-04-30 13:34:17,473 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8655512341:AAG-O1pEwaAIDdrFn4YxPLlFtavgWFDNqzE/getUpdates "HTTP/1.1 200 OK"
+2026-04-30 13:34:19,977 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8655512341:AAG-O1pEwaAIDdrFn4YxPLlFtavgWFDNqzE/getUpdates "HTTP/1.1 200 OK"
+2026-04-30 13:34:19,978 - bot.utils.message_logger - INFO - 📥 [接收-STICKER] | 用戶=5850923751(郭台銘) | 聊天室=-1003709004584(supergroup) | 訊息ID=298072 | 回覆於=295147
+2026-04-30 13:34:31,184 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8655512341:AAG-O1pEwaAIDdrFn4YxPLlFtavgWFDNqzE/getUpdates "HTTP/1.1 200 OK"
+2026-04-30 13:34:42,376 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8655512341:AAG-O1pEwaAIDdrFn4YxPLlFtavgWFDNqzE/getUpdates "HTTP/1.1 200 OK"
+2026-04-30 13:34:45,534 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8655512341:AAG-O1pEwaAIDdrFn4YxPLlFtavgWFDNqzE/getUpdates "HTTP/1.1 200 OK"
+2026-04-30 13:34:45,535 - bot.utils.message_logger - INFO - 📥 [接收-TEXT] | 用戶=7762478489(麻辣乾麵) | 聊天室=-1003709004584(supergroup) | 訊息ID=298073 | 文字='子逸' | 回覆於=295147

@@ -1,0 +1,13 @@
+{
+  "kusto": {
+    "cluster_url": "https://kvc-c0v65cwhjatw2wnpye.northeurope.kusto.windows.net",
+    "ingest_url": "https://ingest-kvc-c0v65cwhjatw2wnpye.northeurope.kusto.windows.net",
+    "region": "northeurope",
+    "database": "telegram_bot_db",
+    "tables": {
+      "users": "users",
+      "logs": "logs",
+      "events": "events"
+    }
+  }
+}

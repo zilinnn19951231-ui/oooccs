@@ -1,0 +1,20 @@
+{
+  "topics": [
+    {
+      "id": 3,
+      "name": "簽到版",
+      "image": "/images/signin-1.png",
+      "variants": [
+        {
+          "id": "4-1",
+          "content": "🌟 每日簽到，好禮轉不停！ 每日登入領點數，連續簽到積分多更多 每滿 20 積分，即可轉動輪盤乙次 ⚠️ 斷簽歸零：記得天天來，中斷一天積分重算",
+          "buttons": [
+            {"data": "do_signin", "text": "📆今日簽到", "type": "callback"},
+            {"data": "spin_wheel", "text": "🎲幸運輪盤", "type": "callback"},
+            {"data": "profile", "text": "👤個人詳情", "type": "callback"}
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,759 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>機器人管理後台 - Dashboard</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: #1a1a2e;
+            color: #eee;
+            padding: 20px;
+            min-height: 100vh;
+        }
+        .dashboard {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px 30px;
+            border-radius: 12px 12px 0 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .header h1 {
+            font-size: 1.5em;
+            color: white;
+        }
+        .header-right {
+            text-align: right;
+        }
+        .status-badge {
+            display: inline-block;
+            padding: 6px 12px;
+            border-radius: 20px;
+            font-size: 0.9em;
+            font-weight: 600;
+        }
+        .status-online {
+            background: #28a745;
+            color: white;
+        }
+        .content-grid {
+            display: grid;
+            grid-template-columns: 280px 1fr;
+            gap: 0;
+            background: #16213e;
+            border-radius: 0 0 12px 12px;
+            overflow: hidden;
+        }
+        .sidebar {
+            background: #0f3460;
+            padding: 20px;
+            border-right: 1px solid #1a3a5e;
+        }
+        .sidebar-section {
+            margin-bottom: 25px;
+        }
+        .sidebar-title {
+            font-size: 0.85em;
+            color: #aaa;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 12px;
+            font-weight: 600;
+        }
+        .sidebar-item {
+            padding: 10px 12px;
+            background: rgba(255,255,255,0.05);
+            border-radius: 8px;
+            margin-bottom: 8px;
+            cursor: pointer;
+            transition: all 0.2s;
+            border-left: 3px solid transparent;
+        }
+        .sidebar-item:hover, .sidebar-item.active {
+            background: rgba(102, 126, 234, 0.2);
+            border-left-color: #667eea;
+        }
+        .sidebar-item .title {
+            font-weight: 600;
+            margin-bottom: 4px;
+        }
+        .sidebar-item .desc {
+            font-size: 0.8em;
+            color: #888;
+        }
+        .toggle-switch {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 10px 0;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+        }
+        .toggle-switch:last-child {
+            border-bottom: none;
+        }
+        .toggle-label {
+            font-size: 0.9em;
+        }
+        .toggle-input {
+            position: relative;
+            width: 44px;
+            height: 24px;
+        }
+        .toggle-input input {
+            opacity: 0;
+            width: 0;
+            height: 0;
+        }
+        .toggle-slider {
+            position: absolute;
+            cursor: pointer;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-color: #444;
+            transition: .4s;
+            border-radius: 24px;
+        }
+        .toggle-slider:before {
+            position: absolute;
+            content: "";
+            height: 18px;
+            width: 18px;
+            left: 3px;
+            bottom: 3px;
+            background-color: white;
+            transition: .4s;
+            border-radius: 50%;
+        }
+        input:checked + .toggle-slider {
+            background-color: #667eea;
+        }
+        input:checked + .toggle-slider:before {
+            transform: translateX(20px);
+        }
+        .main-content {
+            padding: 25px;
+        }
+        .section-title {
+            font-size: 1.2em;
+            margin-bottom: 20px;
+            color: #667eea;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .group-info {
+            background: rgba(255,255,255,0.05);
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+        .group-info-row {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 8px;
+        }
+        .group-info-label {
+            color: #aaa;
+            font-size: 0.9em;
+        }
+        .topic-status {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-top: 15px;
+        }
+        .topic-badge {
+            padding: 6px 12px;
+            border-radius: 6px;
+            font-size: 0.85em;
+            background: rgba(102, 126, 234, 0.2);
+            border: 1px solid #667eea;
+        }
+        .ads-table-container {
+            background: rgba(255,255,255,0.03);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        .ads-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        .ads-table th {
+            background: rgba(102, 126, 234, 0.2);
+            padding: 12px;
+            text-align: left;
+            font-weight: 600;
+            font-size: 0.9em;
+            border-bottom: 2px solid #667eea;
+        }
+        .ads-table td {
+            padding: 12px;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+        }
+        .ads-table tr:hover {
+            background: rgba(255,255,255,0.05);
+        }
+        .checkbox-cell {
+            width: 40px;
+            text-align: center;
+        }
+        .id-cell {
+            width: 60px;
+            color: #888;
+            font-size: 0.85em;
+        }
+        .image-cell {
+            width: 60px;
+        }
+        .image-preview {
+            width: 40px;
+            height: 30px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 4px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.75em;
+            color: #888;
+        }
+        .title-cell {
+            max-width: 400px;
+            font-size: 0.9em;
+            line-height: 1.4;
+        }
+        .buttons-cell {
+            width: 180px;
+        }
+        .btn {
+            padding: 6px 12px;
+            border: none;
+            border-radius: 6px;
+            font-size: 0.85em;
+            cursor: pointer;
+            margin-right: 6px;
+            margin-bottom: 4px;
+            transition: all 0.2s;
+        }
+        .btn-preview {
+            background: #17a2b8;
+            color: white;
+        }
+        .btn-edit {
+            background: #ffc107;
+            color: #000;
+        }
+        .btn-delete {
+            background: #dc3545;
+            color: white;
+        }
+        .btn-save {
+            background: #28a745;
+            color: white;
+        }
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+        }
+        .bottom-bar {
+            margin-top: 20px;
+            padding: 15px;
+            background: rgba(255,255,255,0.05);
+            border-radius: 8px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.7);
+            z-index: 1000;
+            justify-content: center;
+            align-items: center;
+        }
+        .modal.active {
+            display: flex;
+        }
+        .modal-content {
+            background: #16213e;
+            padding: 30px;
+            border-radius: 12px;
+            max-width: 800px;
+            width: 90%;
+            max-height: 90vh;
+            overflow-y: auto;
+        }
+        .modal-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+        .modal-close {
+            background: none;
+            border: none;
+            color: #aaa;
+            font-size: 1.5em;
+            cursor: pointer;
+        }
+        .preview-area {
+            background: rgba(255,255,255,0.05);
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+        .preview-image {
+            max-width: 400px;
+            max-height: 300px;
+            margin: 0 auto 20px;
+            display: block;
+            border-radius: 8px;
+        }
+        .preview-text {
+            white-space: pre-wrap;
+            line-height: 1.6;
+            color: #ccc;
+        }
+        textarea {
+            width: 100%;
+            padding: 12px;
+            background: rgba(255,255,255,0.1);
+            border: 1px solid rgba(255,255,255,0.2);
+            border-radius: 8px;
+            color: #eee;
+            font-size: 0.9em;
+            resize: vertical;
+            min-height: 120px;
+        }
+        .form-group {
+            margin-bottom: 15px;
+        }
+        .form-label {
+            display: block;
+            margin-bottom: 6px;
+            font-size: 0.9em;
+            color: #aaa;
+        }
+        .alert {
+            padding: 12px 20px;
+            border-radius: 8px;
+            margin-bottom: 15px;
+            display: none;
+        }
+        .alert.success {
+            background: rgba(40, 167, 69, 0.2);
+            border: 1px solid #28a745;
+            color: #28a745;
+            display: block;
+        }
+        .alert.error {
+            background: rgba(220, 53, 69, 0.2);
+            border: 1px solid #dc3545;
+            color: #dc3545;
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <div class="dashboard">
+        <!-- Header -->
+        <div class="header">
+            <div>
+                <h1>🤖 機器人管理後台</h1>
+                <div style="font-size: 0.9em; opacity: 0.8; margin-top: 5px;">
+                    群組: 没钱没关系，哥做台水养妳3.0 | ID: -1003709004584 | 成員: 2,530
+                </div>
+            </div>
+            <div class="header-right">
+                <div class="status-badge status-online">🟢 機器人已啟動</div>
+                <div style="font-size: 0.8em; margin-top: 5px; opacity: 0.8;">
+                    Web 後台 仍在运行
+                </div>
+            </div>
+        </div>
+
+        <div class="content-grid">
+            <!-- Sidebar -->
+            <div class="sidebar">
+                <div class="sidebar-section">
+                    <div class="sidebar-title">群組设置</div>
+                    <div class="sidebar-item active" onclick="showSection('section-ads')">
+                        <div class="title">📢 輪播廣告圖文</div>
+                        <div class="desc">管理所有自動輪播的廣告</div>
+                    </div>
+                    <div class="sidebar-item" onclick="showSection('section-features')">
+                        <div class="title">⚙️ 勾選附設功能</div>
+                        <div class="desc">切換機器人功能開關</div>
+                    </div>
+                    <div class="sidebar-item" onclick="showSection('section-topics')">
+                        <div class="title">🗂️ 話題狀態</div>
+                        <div class="desc">查看各話題輪播狀態</div>
+                    </div>
+                    <div class="sidebar-item" onclick="showSection('section-create')">
+                        <div class="title">➕ 創建廣告版面</div>
+                        <div class="desc">上傳新廣告圖文</div>
+                    </div>
+                </div>
+
+                <div class="sidebar-section">
+                    <div class="sidebar-title">功能開關</div>
+                    {% for key, enabled in features.items() %}
+                    <div class="toggle-switch">
+                        <span class="toggle-label">{{ key|replace('_', ' ')|title }}</span>
+                        <label class="toggle-input">
+                            <input type="checkbox" id="feature_{{ key }}" {% if enabled %}checked{% endif %} onchange="updateFeature('{{ key }}', this.checked)">
+                            <span class="toggle-slider"></span>
+                        </label>
+                    </div>
+                    {% endfor %}
+                </div>
+
+                <div class="sidebar-section">
+                    <button class="btn btn-save" onclick="saveAllFeatures()" style="width: 100%; margin-top: 10px;">💾 保存所有設定</button>
+                </div>
+            </div>
+
+            <!-- Main Content -->
+            <div class="main-content">
+                <!-- Ads List Section -->
+                <div id="section-ads" class="content-section">
+                    <div class="section-title">📢 輪播廣告圖文列表</div>
+                    <div class="ads-table-container">
+                        <table class="ads-table">
+                            <thead>
+                                <tr>
+                                    <th class="checkbox-cell"><input type="checkbox" id="selectAll" onchange="toggleSelectAll()"></th>
+                                    <th class="id-cell">編號</th>
+                                    <th>圖片 / 標題</th>
+                                    <th class="buttons-cell">動作</th>
+                                </tr>
+                            </thead>
+                            <tbody id="adsTableBody">
+                                {% for ad in ads %}
+                                <tr data-id="{{ ad.id }}">
+                                    <td class="checkbox-cell"><input type="checkbox" class="ad-select" value="{{ ad.id }}"></td>
+                                    <td class="id-cell">{{ ad.id }}</td>
+                                    <td>
+                                        <div class="title-cell">
+                                            <strong>{{ ad.title or ad.id }}</strong><br>
+                                            <small style="color: #888;">{{ ad.html_content[:80] }}...</small>
+                                        </div>
+                                    </td>
+                                    <td class="buttons-cell">
+                                        <button class="btn btn-preview" onclick="previewAd('{{ ad.id }}')">🔍 預覽</button>
+                                        <button class="btn btn-edit" onclick="editAd('{{ ad.id }}')">✏️ 編輯</button>
+                                        <button class="btn btn-delete" onclick="deleteAd('{{ ad.id }}')">🗑️ 刪除</button>
+                                    </td>
+                                </tr>
+                                {% endfor %}
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="bottom-bar">
+                        <div>
+                            已選擇 <span id="selectedCount">0</span> 條廣告
+                            <button class="btn btn-delete" onclick="deleteSelected()" style="margin-left: 10px;">🗑️ 刪除選中</button>
+                        </div>
+                        <div>
+                            <button class="btn btn-save" onclick="saveAllFeatures()">💾 保存設定</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Features Section -->
+                <div id="section-features" class="content-section" style="display: none;">
+                    <div class="section-title">⚙️ 功能開關設定</div>
+                    <div class="group-info">
+                        <p>即時切換機器人功能，大部分更改無需重啟。</p>
+                    </div>
+                    <div id="featuresList">
+                        {% for key, enabled in features.items() %}
+                        <div class="toggle-switch">
+                            <span class="toggle-label">{{ key|replace('_', ' ')|title }}</span>
+                            <label class="toggle-input">
+                                <input type="checkbox" id="feature_{{ key }}" {% if enabled %}checked{% endif %} onchange="updateFeature('{{ key }}', this.checked)">
+                                <span class="toggle-slider"></span>
+                            </label>
+                        </div>
+                        {% endfor %}
+                    </div>
+                    <div class="bottom-bar">
+                        <button class="btn btn-save" onclick="saveAllFeatures()">💾 保存所有功能設定</button>
+                    </div>
+                </div>
+
+                <!-- Topics Section -->
+                <div id="section-topics" class="content-section" style="display: none;">
+                    <div class="section-title">🗂️ 話題狀態監控</div>
+                    <div class="group-info">
+                        <div class="group-info-row">
+                            <span class="group-info-label">聊天版</span>
+                            <span>ID: 295147 | 正常 ✅</span>
+                        </div>
+                        <div class="group-info-row">
+                            <span class="group-info-label">簽到版</span>
+                            <span>ID: 295149 | 正常 ✅</span>
+                        </div>
+                        <div class="group-info-row">
+                            <span class="group-info-label">博彩版</span>
+                            <span>ID: 295178 | 正常 ✅</span>
+                        </div>
+                        <div class="group-info-row">
+                            <span class="group-info-label">骰子版</span>
+                            <span>ID: 295151 | 正常 ✅</span>
+                        </div>
+                        <div class="group-info-row">
+                            <span class="group-info-label">廣告板</span>
+                            <span>ID: 295156 | 輪播中 🟢</span>
+                        </div>
+                        <div class="group-info-row">
+                            <span class="group-info-label">黑單版</span>
+                            <span>ID: 295209 | 手動查詢 ⏸️</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Create Ad Section -->
+                <div id="section-create" class="content-section" style="display: none;">
+                    <div class="section-title">➕ 創建新廣告</div>
+                    <div class="group-info">
+                        <p>上傳新的廣告圖文，Fill in the details below.</p>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">廣告標題</label>
+                        <input type="text" id="newAdTitle" class="form-control" style="width: 100%; padding: 10px; background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.2); border-radius: 6px; color: #eee;">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">圖片路徑 (相對 ./account/)</label>
+                        <input type="text" id="newAdImage" class="form-control" style="width: 100%; padding: 10px; background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.2); border-radius: 6px; color: #eee;">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">廣告內容 (HTML)</label>
+                        <textarea id="newAdContent"></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">按鈕 (JSON)</label>
+                        <textarea id="newAdButtons" rows="4">[{"text": "📞聯絡我們", "url": "https://t.me/your_group"}, {"text": "🔙返回主選單", "type": "callback", "data": "back_to_main"}]</textarea>
+                    </div>
+                    <button class="btn btn-save" onclick="createAd()">➕ 創建廣告</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Preview Modal -->
+    <div id="previewModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>🔍 預覽廣告</h2>
+                <button class="modal-close" onclick="closeModal('previewModal')">&times;</button>
+            </div>
+            <div id="previewContent"></div>
+        </div>
+    </div>
+
+    <!-- Edit Modal -->
+    <div id="editModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>✏️ 編輯廣告</h2>
+                <button class="modal-close" onclick="closeModal('editModal')">&times;</button>
+            </div>
+            <div id="editContent">
+                <input type="hidden" id="editAdId">
+                <div class="form-group">
+                    <label class="form-label">廣告標題</label>
+                    <input type="text" id="editAdTitle" style="width: 100%; padding: 10px; background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.2); border-radius: 6px; color: #eee;">
+                </div>
+                <div class="form-group">
+                    <label class="form-label">圖片路徑</label>
+                    <input type="text" id="editAdImage" style="width: 100%; padding: 10px; background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.2); border-radius: 6px; color: #eee;">
+                </div>
+                <div class="form-group">
+                    <label class="form-label">HTML 內容</label>
+                    <textarea id="editAdContent" rows="6"></textarea>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">按鈕 (JSON 數組)</label>
+                    <textarea id="editAdButtons" rows="4"></textarea>
+                </div>
+                <button class="btn btn-save" onclick="saveAdEdit()">💾 保存修改</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Alert -->
+    <div id="alertBox" class="alert"></div>
+
+    <script>
+        let currentFeatures = {{ features|tojson }};
+        let adsData = {{ ads|tojson }};
+        let selectedAds = new Set();
+
+        function showSection(id) {
+            document.querySelectorAll('.content-section').forEach(el => el.style.display = 'none');
+            document.querySelectorAll('.sidebar-item').forEach(el => el.classList.remove('active'));
+            document.getElementById(id).style.display = 'block';
+            event.target.closest('.sidebar-item').classList.add('active');
+        }
+
+        function updateFeature(key, value) {
+            currentFeatures[key] = value;
+        }
+
+        async function saveAllFeatures() {
+            try {
+                const response = await fetch('/api/features', {
+                    method: 'POST',
+                    headers: {'Content-Type': 'application/json'},
+                    body: JSON.stringify(currentFeatures)
+                });
+                const result = await response.json();
+                if (result.status === 'success') {
+                    showAlert('✅ 功能設定已保存！', 'success');
+                    // 重啟提示
+                    if (confirm('部分功能需要重啟機器人才能生效。是否立即重啟？')) {
+                        await restartBot();
+                    }
+                } else {
+                    showAlert('❌ 保存失敗：' + result.error, 'error');
+                }
+            } catch (err) {
+                showAlert('❌ 請求失敗：' + err.message, 'error');
+            }
+        }
+
+        function toggleSelectAll() {
+            const selectAll = document.getElementById('selectAll').checked;
+            document.querySelectorAll('.ad-select').forEach(cb => {
+                cb.checked = selectAll;
+                if (selectAll) selectedAds.add(cb.value);
+                else selectedAds.delete(cb.value);
+            });
+            updateSelectedCount();
+        }
+
+        function updateSelectedCount() {
+            document.getElementById('selectedCount').textContent = selectedAds.size;
+        }
+
+        async function previewAd(adId) {
+            const ad = adsData.find(a => a.id == adId);
+            if (!ad) return;
+            const content = `
+                <div class="preview-area">
+                    ${ad.image ? `<img src="/static/${ad.image}" class="preview-image" onerror="this.style.display='none'">` : ''}
+                    <div class="preview-text">${ad.html_content || ad.content || ''}</div>
+                </div>
+                <div><strong>按鈕配置：</strong><pre style="background:rgba(0,0,0,0.3); padding:10px; border-radius:6px; overflow-x:auto;">${JSON.stringify(ad.buttons, null, 2)}</pre></div>
+            `;
+            document.getElementById('previewContent').innerHTML = content;
+            document.getElementById('previewModal').classList.add('active');
+        }
+
+        async function editAd(adId) {
+            const ad = adsData.find(a => a.id == adId);
+            if (!ad) return;
+            document.getElementById('editAdId').value = ad.id;
+            document.getElementById('editAdTitle').value = ad.title || ad.id;
+            document.getElementById('editAdImage').value = ad.image || '';
+            document.getElementById('editAdContent').value = ad.html_content || '';
+            document.getElementById('editAdButtons').value = JSON.stringify(ad.buttons || [], null, 2);
+            document.getElementById('editModal').classList.add('active');
+        }
+
+        async function saveAdEdit() {
+            const id = document.getElementById('editAdId').value;
+            const updated = {
+                id: id,
+                title: document.getElementById('editAdTitle').value,
+                image: document.getElementById('editAdImage').value,
+                html_content: document.getElementById('editAdContent').value,
+                buttons: JSON.parse(document.getElementById('editAdButtons').value || '[]')
+            };
+            // 更新本地数据
+            const idx = adsData.findIndex(a => a.id == id);
+            if (idx !== -1) adsData[idx] = updated;
+            // 保存到服务器（需要实现 API）
+            closeModal('editModal');
+            showAlert('✅ 廣告已更新（本地）', 'success');
+            location.reload(); // 簡單處理：重載頁面
+        }
+
+        async function deleteAd(adId) {
+            if (!confirm('確定刪除這條廣告嗎？')) return;
+            adsData = adsData.filter(a => a.id != adId);
+            selectedAds.delete(adId);
+            updateSelectedCount();
+            showAlert('✅ 廣告已刪除（本地）', 'success');
+            location.reload();
+        }
+
+        function deleteSelected() {
+            if (selectedAds.size === 0) return;
+            if (!confirm(`確定刪除 ${selectedAds.size} 條廣告嗎？`)) return;
+            adsData = adsData.filter(a => !selectedAds.has(a.id));
+            selectedAds.clear();
+            updateSelectedCount();
+            showAlert('✅ 已刪除選中的廣告', 'success');
+            location.reload();
+        }
+
+        async function createAd() {
+            const title = document.getElementById('newAdTitle').value;
+            const image = document.getElementById('newAdImage').value;
+            const content = document.getElementById('newAdContent').value;
+            const buttons = JSON.parse(document.getElementById('newAdButtons').value || '[]');
+            if (!title || !content) {
+                alert('請填寫標題和內容');
+                return;
+            }
+            // 實現創建邏輯
+            showAlert('✅ 廣告創建成功（本地）', 'success');
+            location.reload();
+        }
+
+        async function restartBot() {
+            try {
+                const response = await fetch('/api/restart', { method: 'POST' });
+                const result = await response.json();
+                if (result.status === 'restarting' || result.status === 'not_implemented') {
+                    alert('機器人即將重啟，請稍候...');
+                    setTimeout(() => location.reload(), 3000);
+                }
+            } catch (err) {
+                alert('重啟失敗：' + err.message);
+            }
+        }
+
+        function closeModal(id) {
+            document.getElementById(id).classList.remove('active');
+        }
+
+        function showAlert(msg, type) {
+            const box = document.getElementById('alertBox');
+            box.textContent = msg;
+            box.className = 'alert ' + type;
+            setTimeout(() => box.className = 'alert', 3000);
+        }
+
+        // 初始化
+        document.addEventListener('DOMContentLoaded', () => {
+            updateSelectedCount();
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+{
+  "topics": [
+    {
+      "id": 6,
+      "name": "黑單版",
+      "image": null,
+      "messages": [
+        {
+          "text": "🚫 黑名單查詢\n\n請在此輸入要查詢的用戶ID或用戶名。",
+          "buttons": [
+            {"data": "check_blacklist", "text": "🚫查詢黑單", "type": "callback"}
+          ]
+        }
+      ]
+    }
+  ]
+}

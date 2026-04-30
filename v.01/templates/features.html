@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>機器人功能管理後台</title>
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+        h1 {
+            color: #333;
+            text-align: center;
+            margin-bottom: 10px;
+            font-size: 1.8em;
+        }
+        .subtitle {
+            text-align: center;
+            color: #666;
+            margin-bottom: 30px;
+            font-size: 0.9em;
+        }
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 12px;
+            margin-bottom: 30px;
+        }
+        .feature-item {
+            display: flex;
+            align-items: flex-start;
+            padding: 12px;
+            background: #f8f9fa;
+            border-radius: 8px;
+            transition: transform 0.2s, box-shadow 0.2s;
+            border: 1px solid #e9ecef;
+        }
+        .feature-item:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        .feature-checkbox {
+            width: 20px;
+            height: 20px;
+            margin-right: 12px;
+            margin-top: 2px;
+            cursor: pointer;
+            flex-shrink: 0;
+        }
+        .feature-text {
+            flex: 1;
+            cursor: pointer;
+        }
+        .feature-title {
+            font-weight: 600;
+            color: #333;
+            margin-bottom: 2px;
+            font-size: 0.95em;
+        }
+        .feature-desc {
+            font-size: 0.8em;
+            color: #666;
+            line-height: 1.4;
+        }
+        .button-group {
+            display: flex;
+            gap: 12px;
+            justify-content: center;
+            margin-top: 20px;
+        }
+        button {
+            padding: 12px 28px;
+            font-size: 15px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: all 0.2s;
+            font-weight: 600;
+            min-width: 120px;
+        }
+        .btn-save {
+            background: #28a745;
+            color: white;
+        }
+        .btn-save:hover {
+            background: #218838;
+            transform: scale(1.03);
+        }
+        .btn-restart {
+            background: #007bff;
+            color: white;
+        }
+        .btn-restart:hover {
+            background: #0056b3;
+            transform: scale(1.03);
+        }
+        .btn-refresh {
+            background: #6c757d;
+            color: white;
+        }
+        .btn-refresh:hover {
+            background: #545b62;
+            transform: scale(1.03);
+        }
+        .status-box {
+            margin-top: 20px;
+            padding: 12px;
+            border-radius: 6px;
+            text-align: center;
+            font-weight: 600;
+            display: none;
+        }
+        .status-success {
+            background: #d4edda;
+            color: #155724;
+            border: 1px solid #c3e6cb;
+            display: block;
+        }
+        .status-error {
+            background: #f8d7da;
+            color: #721c24;
+            border: 1px solid #f5c6cb;
+            display: block;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 20px;
+            color: #666;
+            font-size: 0.85em;
+        }
+        .last-update {
+            color: #888;
+            font-size: 0.85em;
+            text-align: center;
+            margin-top: 10px;
+        }
+        .badge {
+            display: inline-block;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-size: 0.75em;
+            font-weight: bold;
+            margin-left: 8px;
+        }
+        .badge-on { background: #28a745; color: white; }
+        .badge-off { background: #dc3545; color: white; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🤖 機器人功能管理後台</h1>
+        <p class="subtitle">勾選功能即可即時啟用 / 關閉（部分功能需重啟）</p>
+
+        <form id="featureForm">
+            <div class="feature-grid">
+                {% for key, enabled in features.items() %}
+                <div class="feature-item">
+                    <input type="checkbox"
+                           class="feature-checkbox"
+                           id="{{ key }}"
+                           name="{{ key }}"
+                           {% if enabled %}checked{% endif %}>
+                    <div class="feature-text" onclick="toggleCheckbox('{{ key }}')">
+                        <div class="feature-title">
+                            {{ key|replace('_', ' ')|title }}
+                            <span class="badge {{ 'badge-on' if enabled else 'badge-off' }}">
+                                {{ '開啟' if enabled else '關閉' }}
+                            </span>
+                        </div>
+                        <div class="feature-desc">
+                            {% if key == 'auto_startup_messages' %}
+                                開機時自動發送各話題圖文（簽到/骰子/博彩/廣告）
+                            {% elif key == 'auto_startup_ad' %}
+                                開機時自動發送一則廣告到廣告版
+                            {% elif key == 'hourly_ads' %}
+                                每小時自動輪播廣告（廣告版）
+                            {% elif key == 'checkin' %}
+                                每日簽到系統（包含連續簽到獎勵）
+                            {% elif key == 'wheel' %}
+                                幸運輪盤（消耗積分轉盤）
+                            {% elif key == 'blacklist_query' %}
+                                黑名單查詢功能（手動觸發）
+                            {% elif key == 'delete_commands' %}
+                                自動刪除群組中的指令消息
+                            {% elif key == 'scheduled_greeting' %}
+                                定時問候（14:50 / 15:30 提醒簽到）
+                            {% elif key == 'log_filter' %}
+                                過濾 HTTP deleteMessage 請求日誌
+                            {% elif key == 'all_pages_have_back' %}
+                                所有頁面包含返回主選單按鈕
+                            {% else %}
+                                機器人功能
+                            {% endif %}
+                        </div>
+                    </div>
+                </div>
+                {% endfor %}
+            </div>
+
+            <div class="button-group">
+                <button type="submit" class="btn-save">💾 保存設定</button>
+                <button type="button" class="btn-refresh" onclick="loadFeatures()">🔄 重新整理</button>
+                <button type="button" class="btn-restart" onclick="restartBot()">🔄 重啟機器人</button>
+            </div>
+        </form>
+
+        <div id="statusMsg" class="status-box"></div>
+
+        <div class="last-update">
+            最後更新：<span id="lastUpdate">{{ now }}</span>
+        </div>
+
+        <div class="footer">
+            💡 提示：大部分功能即時生效，无需重啟。<br>
+            部分功能（如排程任務）需點擊「重啟機器人」按鈕。
+        </div>
+    </div>
+
+    <script>
+        // 切換勾選框
+        function toggleCheckbox(name) {
+            const checkbox = document.getElementById(name);
+            checkbox.checked = !checkbox.checked;
+            updateBadge(name, checkbox.checked);
+        }
+
+        // 更新徽章狀態
+        function updateBadge(name, enabled) {
+            const badge = document.querySelector(`#${name}`).parentElement.querySelector('.badge');
+            if (badge) {
+                badge.textContent = enabled ? '開啟' : '關閉';
+                badge.className = 'badge ' + (enabled ? 'badge-on' : 'badge-off');
+            }
+        }
+
+        // 提交表單
+        document.getElementById('featureForm').addEventListener('submit', async (e) => {
+            e.preventDefault();
+
+            const formData = new FormData(e.target);
+            const data = {};
+            // 收集所有 checkbox 狀態
+            document.querySelectorAll('.feature-checkbox').forEach(cb => {
+                data[cb.name] = cb.checked;
+            });
+
+            try {
+                const response = await fetch('/api/features', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(data)
+                });
+                const result = await response.json();
+
+                const statusEl = document.getElementById('statusMsg');
+                if (result.status === 'success') {
+                    statusEl.textContent = '✅ 設定儲存成功！大部分功能即時生效。';
+                    statusEl.className = 'status-box status-success';
+                    document.getElementById('lastUpdate').textContent = new Date().toLocaleString('zh-TW');
+                } else {
+                    statusEl.textContent = '❌ 儲存失敗：' + (result.error || '未知錯誤');
+                    statusEl.className = 'status-box status-error';
+                }
+            } catch (err) {
+                document.getElementById('statusMsg').textContent = '❌ 請求失敗：' + err.message;
+                document.getElementById('statusMsg').className = 'status-box status-error';
+            }
+        });
+
+        // 重新整理
+        function loadFeatures() {
+            location.reload();
+        }
+
+        // 重啟機器人
+        async function restartBot() {
+            if (!confirm('確定要重啟機器人嗎？\n\n重啟期間機器人將暫停服務約 3-5 秒。')) return;
+
+            try {
+                const response = await fetch('/api/restart', { method: 'POST' });
+                const result = await response.json();
+                if (result.status === 'restarting' || result.status === 'not_implemented') {
+                    alert('機器人即將重啟，請稍候...');
+                    // 延遲後重新整理頁面
+                    setTimeout(() => location.reload(), 3000);
+                } else {
+                    alert('重啟失敗：' + (result.error || '未知錯誤'));
+                }
+            } catch (err) {
+                alert('請求失敗：' + err.message);
+            }
+        }
+
+        // 初始化：設定所有 checkbox 的 badge
+        document.addEventListener('DOMContentLoaded', () => {
+            document.querySelectorAll('.feature-checkbox').forEach(cb => {
+                updateBadge(cb.name, cb.checked);
+            });
+        });
+    </script>
+</body>
+</html>

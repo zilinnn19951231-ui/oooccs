@@ -1,0 +1,43 @@
+{
+  "topics": [
+    {
+      "id": 1,
+      "name": "廣告版",
+      "image": "/images/ads-1.png",
+      "messages": [
+        {
+          "text": "歡迎來到OSC娛樂城！",
+          "buttons": [
+            {"text": "註冊帳號", "url": "https://t.me/KTLL_vip_1"},
+            {"text": "聯繫客服", "url": "https://t.me/osc_168"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "聊天版",
+      "image": null,
+      "messages": [
+        {
+          "text": "歡迎來到聊天版！請遵守群規。",
+          "buttons": []
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "簽到版",
+      "image": "/images/signin-1.png",
+      "messages": [
+        {
+          "text": "每日簽到領取積分！",
+          "buttons": [
+            {"data": "do_signin", "text": "今日簽到", "type": "callback"},
+            {"data": "spin_wheel", "text": "幸運輪盤", "type": "callback"}
+          ]
+        }
+      ]
+    }
+  ]
+}

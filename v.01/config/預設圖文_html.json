@@ -1,0 +1,60 @@
+{
+  "topics": [
+    {
+      "id": 295156,
+      "name": "廣告版",
+      "rotation_interval_hours": 1,
+      "image": "account/2-1-1.png",
+      "messages": [
+        {
+          "html_content": "<b>鄭重申明・廣告請私訊版主天樂・否則一律劃除・嚴重者禁言！！誤鎖請洽版主天樂解鎖</b><br><b>任何業務周題及資金相園非群組擔保一概不認！！目前沒錢沒園係授權分支線√</b><br><br>1.沒錢沒關係·哥做台水養妳3.0<br>2.沒錢沒關係·哥做車隊養你1.0<br>3.沒錢沒關係·哥用資源養你1.0<br>4.沒錢沒關係·姊做通訊養你1.0<br>5.沒錢沒關係·姊做幣商養你1.0<br>6.沒錢沒關係·姊做精聊（擔保）養你1.0<br>7.沒錢沒關係·姊搞制毒養你2.0<br>8.沒錢沒關係·姊做食品養你1.0<br>9.沒錢沒關係·姊賣果凍養你1.0<br>10.越南大船即將入港 🇻🇳<br><br><b>每日不定期抽獎USDT禮物會員體驗金等・贊助請聯群主24小時在線</b>",
+          "buttons": [
+            {"text": "📞我要上廣", "url": "https://t.me/KTLL_vip"},
+            {"text": "📊廣告統整", "type": "callback", "data": "ad_summary"},
+            {"text": "🔙返回主選單", "type": "callback", "data": "back_to_main"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 295147,
+      "name": "聊天版",
+      "rotation_interval_hours": 1,
+      "image": "account/2-1-1.png",
+      "messages": [
+        {
+          "html_content": "1️⃣ 關注官方機器：台水養你 🔰群管 ☻<br>2️⃣ 回群進行簽到：台水養你 🔰簽到版<br>3️⃣ 點擊解除限制：即可回到本群聊天版<br><br>🚫 聊天版嚴禁事項：<br>• 嚴禁未經許可的私發廣告或導流連結。<br>• 涉及詐騙、造謠或惡意攻擊者，直接封禁。<br>• ☻ 轉帳交易請務必先與主帳 8755009995 通話確認，切勿私下匯款。<br><br>• 獲取積分請至：📅 簽到版<br>• 獲取最新聊天：📰 聊天版<br>━━━━━━━━━━━━━<br>⚠️ 資訊繁雜，請自行甄別內容真偽！",
+          "buttons": [
+            {"text": "🔰聯絡版主", "url": "https://t.me/KTLL_vip"},
+            {"text": "📢廣告投放", "url": "https://t.me/KTLL_vip"},
+            {"text": "🔙返回主選單", "type": "callback", "data": "back_to_main"}
+          ]
+        },
+        {
+          "html_content": "🔥 最後 15 分鐘！你的積分加碼包準備好了嗎？<br><br>還有最後 15 分鐘！今晚 8 點到 9 點，只要完成 【二簽】，直接領取 +4 積分！<br><br>這可是升級您的娛樂庋度、加速兌換發財金的最快捷徑。活動區已經準備好，就等您來挑戰！<br><br>👇 現在就點擊下方按鈕進行簽到，為今晚的活動蓄力！<br>⚠️ 溫馨提醒：二簽活動僅限 20:00-21:00，逾期不候，把握積分翻倍機會！<br>━━━━━━━━━━━━━━",
+          "buttons": [
+            {"text": "🎰 直達活動區遊樂", "url": "https://t.me/KTLL_vip_1/295149"},
+            {"text": "🔙返回主選單", "type": "callback", "data": "back_to_main"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 295149,
+      "name": "簽到版",
+      "rotation_interval_hours": 1,
+      "image": "account/4-6-1.png",
+      "messages": [
+        {
+          "html_content": "🔰 台水群簽到系統 🔰<br><br>📆 每日簽到領取 1-3 點積分<br>🎯 滿 20 積分可轉動幸運輪盤<br>💰 輪盤獎品包含 USDT、點數、會員體驗金<br><br>⚡️ 連續簽到獎勵：<br>• 1-4 日：每次 1 點<br>• 5-6 日：每次 2 點<br>• 7 日以上：每次 3 點<br><br>👇 立即簽到開始累積積分！",
+          "buttons": [
+            {"text": "📆今日簽到", "type": "callback", "data": "do_signin"},
+            {"text": "🎯幸運輪盤", "type": "callback", "data": "spin_wheel"},
+            {"text": "👤個人詳情", "type": "callback", "data": "profile"},
+            {"text": "🔙返回主選單", "type": "callback", "data": "back_to_main"}
+          ]
+        }
+      ]
+    }
+  ]
+}

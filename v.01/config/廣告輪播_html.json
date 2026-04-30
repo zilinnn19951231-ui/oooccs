@@ -1,0 +1,174 @@
+{
+  "ads": [
+    {
+      "id": "ADS-1",
+      "image": "account/ads-1.png",
+      "buttons": [
+        {"text": "☀️廣告配合找天樂", "url": "https://t.me/KTLL_vip"},
+        {"text": "🌎疑難雜症找伯樂", "url": "https://t.me/vvvip_gmb"},
+        {"text": "🔙返回主選單", "type": "callback", "data": "back_to_main"}
+      ],
+      "html_content": "初玖科技｜視覺視覺傳達與商業訂製<br><br>我們不僅是美工，更是您業務拓展的視覺後盾。由「優娜美工團隊」領軍，專注於打造高擬真的商業視覺場景，精準提升您的業務轉換率。<br><br><b>核心服務項目</b><br>金融影像：各類銀行流水、支付截圖、對帳明細，細節高度擬真。<br><br>廣告設計：高轉換率行銷海報、動態視覺、品牌介面設計。<br><br>證件憑證：專業身分識別與憑證排版，精密修圖與結構優化。<br><br>信任背書：表彰圖、成就獎項與對話截圖，建立品牌專業形象。"
+    },
+    {
+      "id": "ADS-2",
+      "image": "account/ads-2.png",
+      "buttons": [
+        {"text": "☀️廣告配合找天樂", "url": "https://t.me/KTLL_vip"},
+        {"text": "🌎疑難雜症找伯樂", "url": "https://t.me/vvvip_gmb"},
+        {"text": "🔙返回主選單", "type": "callback", "data": "back_to_main"}
+      ],
+      "html_content": "<b>尤娜美工 | 照片美工 | 證件美工 | 實物拍攝 | 進線查詢 | 委任合同</b><br><br>頻道美化 | 表情訂製 | 圖標訂製 | 貼圖訂製 | 話題訂製 | 🛜 ᴛᴇʟᴇɢʀᴀ<br>抖音美化 | 影視訂製 | 客製訂製 | 身分訂製 | 色號訂製 | 😃ᴛɪᴋᴛᴏᴋ<br>海外銀行 | 中國銀行 | 台灣銀行 | 轉帳流水 | 匯款紀錄 | 📱ʙᴀɴ ᴀᴘ<br>酒店機票 | 酒店訂單 | 機票訂單 | 罰單製作 | 開庭紀錄 | 📱ᴛʀɪ<br>支付寶單 | 微信支付 | 抖音支付 | 紅包轉帳 | 聊天內容 | 👍ᴀʟɪᴀʏ : ǫǫ : ᴡᴇᴄʜᴀ : ᴛɪᴋᴛᴏᴋ<br>身分證照 | 護照修訂 | 駕駛證照 | 健保卡照 | 台胞證照 | 😶‍🌫️ɪᴅ_ᴄᴏᴅᴇ<br>公家印章 | 印章合同 | 證件實物 | 手寫合同 | 現場手刻 | 📄 此項目建議使用電話溝通<br><br>@ChuNine769 👈 私訊了解更多詳情"
+    },
+    {
+      "id": "ADS-3",
+      "image": "account/ads-3.png",
+      "buttons": [
+        {"text": "☀️廣告配合找天樂", "url": "https://t.me/KTLL_vip"},
+        {"text": "🌎疑難雜症找伯樂", "url": "https://t.me/vvvip_gmb"},
+        {"text": "🔙返回主選單", "type": "callback", "data": "back_to_main"}
+      ],
+      "html_content": "😉<b>尤娜美工 | 照片美工 | 證件美工 | 實物拍攝 | 進線查詢 | 委任合同</b><br><br>頻道美化 | 表情訂製 | 圖標訂製 | 貼圖訂製 | 話題訂製 | 🛜 ᴛᴇʟᴇɢʀᴀ<br>抖音美化 | 影視訂製 | 客製訂製 | 身分訂製 | 色號訂製 | 😃ᴛɪᴋᴛᴏᴋ<br>海外銀行 | 中國銀行 | 台灣銀行 | 轉帳流水 | 匯款紀錄 | 📱ʙᴀɴ ᴀᴘ<br>酒店機票 | 酒店訂單 | 機票訂單 | 罰單製作 | 開庭紀錄 | 📱ᴛʀɪ<br>支付寶單 | 微信支付 | 抖音支付 | 紅包轉帳 | 聊天內容 | 👍ᴀʟɪᴀʏ : ǫǫ : ᴡᴇᴄʜᴀ : ᴛɪᴋᴛᴏᴋ<br>身分證照 | 護照修訂 | 駕駛證照 | 健保卡照 | 台胞證照 | 😶‍🌫️ɪᴅ_ᴄᴏᴅᴇ<br>公家印章 | 印章合同 | 證件實物 | 手寫合同 | 現場手刻 | 📄 此項目建議使用電話溝通<br><br>@ChuNine769 👈 私訊了解更多詳情"
+    },
+    {
+      "id": "ADS-4",
+      "image": "account/ads-4.png",
+      "buttons": [
+        {"text": "☀️廣告配合找天樂", "url": "https://t.me/KTLL_vip"},
+        {"text": "🌎疑難雜症找伯樂", "url": "https://t.me/vvvip_gmb"},
+        {"text": "🔙返回主選單", "type": "callback", "data": "back_to_main"}
+      ],
+      "html_content": "<b>案例一：電商/業務員的「全能 Telegram 秘書」</b><br><br>關鍵詞自動回覆：設定常見問題（FAQ），客戶輸入關鍵字秒回圖文訊息。<br><br>支付串接通知：客戶回報匯款後，機器人自動通知管理員，並引導客戶填寫寄送資料。<br><br>定期推播：每天定時向群組發送優惠活動或行情提醒。<br><br>導入成效：減少 80% 人工客服壓力，確保 24 小時回覆不漏單。<br>痛點：客戶詢問訊息爆炸，重複回答價格、規格、匯款方式，導致漏單且回覆慢。<br><br>@ChuNine769 👈 私訊了解更多詳情"
+    },
+    {
+      "id": "ADS-5",
+      "image": "account/ads-5.png",
+      "buttons": [
+        {"text": "☀️廣告配合找天樂", "url": "https://t.me/KTLL_vip"},
+        {"text": "🌎疑難雜症找伯樂", "url": "https://t.me/vvvip_gmb"},
+        {"text": "🔙返回主選單", "type": "callback", "data": "back_to_main"}
+      ],
+      "html_content": "不想再熬夜做重複的工作了？✨<br><br>每天忙著回覆訊息、整理資料、處理訂單？您的時間應該花在「更有價值」的事上！<br><br>把煩人的瑣事交給機器人，把您的專業發揮在更重要的地方吧！我們提供：<br><br>精緻網站架設：讓您的品牌一眼吸睛。<br>🧠 超強 TG 機器人：您的全能助手，全年無休不罷工。<br>🤖 自動化工具開發：自動抓取、自動發送，這才是現代人的工作模式！<br><br>🔥 限時優惠：現在諮詢，享專屬客製化評估服務！<br>💬 歡迎直接留言「+1」或私訊，讓我們聊聊如何幫您節省時間！"
+    },
+    {
+      "id": "ADS-6",
+      "image": "account/ads-6.png",
+      "buttons": [
+        {"text": "☀️廣告配合找天樂", "url": "https://t.me/KTLL_vip"},
+        {"text": "🌎疑難雜症找伯樂", "url": "https://t.me/vvvip_gmb"},
+        {"text": "🔙返回主選單", "type": "callback", "data": "back_to_main"}
+      ],
+      "html_content": "<b>鄭重申明，廣告請私訊版主天樂，否則一律刪除，嚴重者禁言‼️誤鎖請洽版主天樂解鎖</b><br>任何業務問題及資金相關非群組擔保一概不認‼️<br><br><b>目前沒錢沒關係授權分支線✅</b><br>1. 沒錢沒關係·哥做台水養妳 3.0<br>2. 沒錢沒關係·哥做車隊養你1.0<br>3. 沒錢沒關係·哥用資源養你1.0<br>4. 沒錢沒關係·姊做通訊養你1.0<br>5. 沒錢沒關係·姊做幣商養你1.0<br>6. 沒錢沒關係·姊做精聊（擔保）養你1.0<br>7. 沒錢沒關係·姊搞制毒養你2.0<br>8. 沒錢沒關係·姊做食品養你1.0<br>9. 沒錢沒關係·姊賣果凍養你1.0<br>10. 越南大船即將入港 🇻🇳<br><br>每日不定期抽獎USDT、禮物、會員、體驗金等，贊助請聯繫群主24小時在線🤝"
+    },
+    {
+      "id": "ADS-9",
+      "image": "account/ads-9.png",
+      "buttons": [
+        {"text": "☀️廣告配合找天樂", "url": "https://t.me/KTLL_vip"},
+        {"text": "🌎疑難雜症找伯樂", "url": "https://t.me/vvvip_gmb"},
+        {"text": "🔙返回主選單", "type": "callback", "data": "back_to_main"}
+      ],
+      "html_content": "🎶開心玩狀況一定要搭配娛樂城<br>全台販售各項食品😀<br>煙蛋 法拉利 大麻 飲料 🍇🍬 🚬🌈💀<br><br>🌟購買食品點這裡<br><br>現在點這裡加入萌萌代理娛樂城🪙<br>萌萌真人代理<br>🌟萌萌不倒陪你到老<br>首充送50%<br>更多好禮回饋只在OSC<br>推薦碼：<br> JF8074<br><br>🃏點這裡加入OSC娛樂<br><br>還有匿名USDT信用卡🪙 支援外幣 網購 Applystore商店香港用戶可使用 有U不知道怎麼在國外消費嗎？<br>點這裡辦理免實名信用卡<br>辦卡點我💳 不會申辦的都可以問我"
+    },
+    {
+      "id": "ADS-10",
+      "image": "account/ads-10.mp4",
+      "buttons": [
+        {"text": "☀️廣告配合找天樂", "url": "https://t.me/KTLL_vip"},
+        {"text": "🌎疑難雜症找伯樂", "url": "https://t.me/vvvip_gmb"},
+        {"text": "🔙返回主選單", "type": "callback", "data": "back_to_main"}
+      ],
+      "html_content": "㊖古天乐2.0㊖ 、𝑷𝒆𝒕𝒆𝒓·𝑩𝒓𝒚𝒅（資金往來裸訊確認）、伯樂《唯一帳號請認準本人》、𝑵𝒊𝒏𝒂｜泰國果凍、黎明3.0、𝐁𝐞𝐚𝐫、麻辣乾麵<br><br>🎶感謝以上訂製支持<br><br>國際知名品牌OSC一槍過娛樂城<br>全球首創 信譽至上<br><br>每一段心事<br>都值得被聽見每一份情緒都該被好好珍藏🎵<br><br>我會把你的經歷寫成<br>專屬於你獨一無二的歌讓<br>旋律替你說出所有心聲🎤<br><br>想要聽完整版的朋友<br>歡迎私訊歌曲擁有者索取🔔<br>或直接到汽水音樂搜尋歌名就能聽到嚕～🎧<br><br>有興趣直接後台私訊 @zzz870909 💌"
+    },
+    {
+      "id": "ADS-11",
+      "image": "account/ads-11.png",
+      "buttons": [
+        {"text": "☀️廣告配合找天樂", "url": "https://t.me/KTLL_vip"},
+        {"text": "🌎疑難雜症找伯樂", "url": "https://t.me/vvvip_gmb"},
+        {"text": "🔙返回主選單", "type": "callback", "data": "back_to_main"}
+      ],
+      "html_content": "⚡️<b>《沒錢沒關係，哥做台水養妳3.0 x 一槍過國際娛樂城》全新活動⚡️</b><br><br>凡是邀請5️⃣位好友加入社群（上線期間需在一週內）即可免費獲得5️⃣u，限量名額5️⃣0️⃣位，額滿截止，邀請完成後需截圖給我審核完成後統一發放！<br><br>這只是開頭，之後的活動只會越來越多，歡迎社群內的各位都能踴躍參加，一起把群組活躍度拉到最高點💎<br><br>🚀本活動由伯樂聯合舉辦🚀"
+    },
+    {
+      "id": "ADS-12",
+      "image": "account/ads-12.png",
+      "buttons": [
+        {"text": "☀️廣告配合找天樂", "url": "https://t.me/KTLL_vip"},
+        {"text": "🌎疑難雜症找伯樂", "url": "https://t.me/vvvip_gmb"},
+        {"text": "🔙返回主選單", "type": "callback", "data": "back_to_main"}
+      ],
+      "html_content": ""
+    },
+    {
+      "id": "ADS-13",
+      "image": "account/ads-13.png",
+      "buttons": [
+        {"text": "☀️廣告配合找天樂", "url": "https://t.me/KTLL_vip"},
+        {"text": "🌎疑難雜症找伯樂", "url": "https://t.me/vvvip_gmb"},
+        {"text": "🔙返回主選單", "type": "callback", "data": "back_to_main"}
+      ],
+      "html_content": ""
+    },
+    {
+      "id": "ADS-14",
+      "image": "account/ads-14.png",
+      "buttons": [
+        {"text": "☀️廣告配合找天樂", "url": "https://t.me/KTLL_vip"},
+        {"text": "🌎疑難雜症找伯樂", "url": "https://t.me/vvvip_gmb"},
+        {"text": "🔙返回主選單", "type": "callback", "data": "back_to_main"}
+      ],
+      "html_content": "收🔘各電信預付 / 月租卡/esim<br>購🔘銀行卡｜電子支付｜租車<br><br>全🔘送禮 ｜ 潑屎 ｜ 花藝<br>台🔘外送 ｜ 黑莓 / 註冊卡<br><br>各🔘實卡接碼 ｜ 網路 esim<br>國🔘IP｜Line｜IG｜FB ⋯⋯<br><br>服🔘代開會員｜代充ton / 星星<br>務🔘飛機號｜客製代辦app<br><br>誠🔘超商點卡人員<br>徵🔘自存｜無卡提人員<br><br>🎀🥸@ullqq & @u5177bu"
+    },
+    {
+      "id": "ADS-15",
+      "image": "account/ads-15.png",
+      "buttons": [
+        {"text": "☀️廣告配合找天樂", "url": "https://t.me/KTLL_vip"},
+        {"text": "🌎疑難雜症找伯樂", "url": "https://t.me/vvvip_gmb"},
+        {"text": "🔙返回主選單", "type": "callback", "data": "back_to_main"}
+      ],
+      "html_content": "‼️‼️‼️<br><br>認準嘉年華唯一電話：<br>魔獸老闆 +888 0593 4621<br>石昊 +888 0493 7265<br><br>   交易前請認準再認準<br>         ◇仿號盛行◇<br>         ●謹防騙子●"
+    },
+    {
+      "id": "ADS-16",
+      "image": "account/ads-16.png",
+      "buttons": [
+        {"text": "☀️廣告配合找天樂", "url": "https://t.me/KTLL_vip"},
+        {"text": "🌎疑難雜症找伯樂", "url": "https://t.me/vvvip_gmb"},
+        {"text": "🔙返回主選單", "type": "callback", "data": "back_to_main"}
+      ],
+      "html_content": "🎀  賣  號  の  u   🎀<br>- - - - - - - - - - - -<br>➡️ 台·日·泰·港 Line<br>➡️ 各國Facebook <br>➡️ 各國Instagram/Threads<br>➡️ 探探/Tinder/Singal/派愛⋯<br>➡️ 台灣實卡接碼/客製代辦app<br>➡️ Telegram 會員/號/星星<br>- - - - - - - - - - - - - - - - - - -<br>🥸 熱門｜冷門app 通通都有<br>🥸 私訊 @ullqq @u5177bu"
+    },
+    {
+      "id": "ADS-17",
+      "image": "account/ads-17.png",
+      "buttons": [
+        {"text": "☀️廣告配合找天樂", "url": "https://t.me/KTLL_vip"},
+        {"text": "🌎疑難雜症找伯樂", "url": "https://t.me/vvvip_gmb"},
+        {"text": "🔙返回主選單", "type": "callback", "data": "back_to_main"}
+      ],
+      "html_content": "《沒錢沒關係，哥做台水養妳3.0》今晚8點妞妞<br><br>時間：台灣20:00～21:00。僅開一小時<br>玩法很簡單，跟版主天樂比妞妞點數，誰大誰贏！<br>贏家領10U體驗金，名額限50人，滿即關<br>😀 規則：<br>1️⃣ 版主不喬事<br>2️⃣ 不會玩先問<br>3️⃣ 有問題當場講，過了不處理"
+    },
+    {
+      "id": "ADS-18",
+      "image": "account/ads-18.png",
+      "buttons": [
+        {"text": "☀️廣告配合找天樂", "url": "https://t.me/KTLL_vip"},
+        {"text": "🌎疑難雜症找伯樂", "url": "https://t.me/vvvip_gmb"},
+        {"text": "🔙返回主選單", "type": "callback", "data": "back_to_main"}
+      ],
+      "html_content": ""
+    },
+    {
+      "id": "ADS-19",
+      "image": "account/ads-19.png",
+      "buttons": [
+        {"text": "☀️廣告配合找天樂", "url": "https://t.me/KTLL_vip"},
+        {"text": "🌎疑難雜症找伯樂", "url": "https://t.me/vvvip_gmb"},
+        {"text": "🔙返回主選單", "type": "callback", "data": "back_to_main"}
+      ],
+      "html_content": "收🔘各電信預付 / 月租卡/esim<br>購🔘銀行卡｜電子支付｜租車<br><br>全🔘送禮 ｜ 潑屎 ｜ 花藝<br>台🔘外送 ｜ 黑莓 / 註冊卡<br><br>各🔘實卡接碼 ｜ 網路 esim<br>國🔘IP｜Line｜IG｜FB ⋯⋯<br><br>服🔘代開會員｜代充ton / 星星<br>務🔘飛機號｜客製代辦app<br><br>誠🔘超商點卡人員<br>徵🔘自存｜無卡提人員<br><br>🎀🥸@ullqq & @u5177bu"
+    }
+  ]
+}

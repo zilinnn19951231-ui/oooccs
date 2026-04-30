@@ -1,0 +1,13 @@
+{
+  "all_pages_have_back": true,
+  "auto_startup_ad": false,
+  "auto_startup_messages": false,
+  "blacklist_query": true,
+  "checkin": true,
+  "delete_commands": true,
+  "dice": true,
+  "hourly_ads": true,
+  "log_filter": true,
+  "scheduled_greeting": true,
+  "wheel": true
+}

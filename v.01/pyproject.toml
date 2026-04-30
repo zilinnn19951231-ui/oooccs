@@ -1,0 +1,80 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "taishui-telegram-bot"
+description = "台水群管 Telegram 機器人 - Python 3.11 現代化重構"
+version = "2.0.0"
+authors = [{name = "BLACKBOXAI", email = "ai@blackbox.com"}]
+license = "MIT"
+readme = "README.md"
+requires-python = ">=3.11"
+classifiers = [
+    "Programming Language :: Python :: 3.11",
+    "Framework :: AsyncIO",
+    "Topic :: Communications :: Chat",
+    "License :: OSI Approved :: MIT License",
+]
+dependencies = [
+    "python-telegram-bot[job-queue]==20.7",
+    "aiosqlite==0.19.0",
+    "pydantic-settings==2.3.4",
+    "APScheduler==3.10.4",
+    "python-dotenv==1.0.0",
+    "rich==13.7.1",
+    "aiofiles==23.2.1",
+    "typing-extensions==4.11.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "ruff==0.5.1",
+    "mypy==1.11.0",
+    "pytest==8.3.1",
+    "pytest-asyncio==0.24.0",
+    "pytest-cov==5.0.0",
+    "fastapi==0.115.0",
+    "uvicorn[standard]==0.30.5",
+]
+
+[project.scripts]
+bot = "bot.core.app:main"
+
+[tool.hatch.build.targets.wheel.shared-data]
+"project-metadata.toml" = "project-metadata.toml"
+
+[tool.ruff]
+line-length = 88
+target-version = "py311"
+extend-exclude = [".git", "assets", "data", "logs"]
+
+[tool.ruff.lint]
+select = ["E", "F", "B", "Q", "W", "I", "N", "S", "T20", "ARG", "P", "PT", "PIE", "UP", "YTT"]
+ignore = ["E501"]  # 行長警告
+
+[tool.ruff.lint.per-file-ignores]
+"__init__.py" = ["F401"]
+"pyproject.toml" = ["ANN"]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
+skip-magic-trailing-comma = false
+line-ending = "auto"
+
+[tool.mypy]
+python_version = "3.11"
+warn_return_any = true
+warn_unused_configs = true
+disallow_untyped_defs = true
+disallow_incomplete_defs = true
+
+[[tool.mypy.overrides]]
+module = ["telegram.*", "apscheduler.*"]
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+addopts = "-v --cov=src/bot --cov-report=html"

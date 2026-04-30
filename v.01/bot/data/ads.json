@@ -1,0 +1,13 @@
+{
+  "ads": [
+    {
+      "id": 1,
+      "text": "歡迎加入OSC娛樂城！\n✨免實名認證 ✨不限定IP全球皆可遊玩\n💰首儲50%優惠 💰最高領200U",
+      "image": "/images/ads-1.png",
+      "buttons": [
+        {"text": "📔帳號註冊", "url": "https://t.me/KTLL_vip_1"},
+        {"text": "👤聯繫客服", "url": "https://t.me/osc_168"}
+      ]
+    }
+  ]
+}

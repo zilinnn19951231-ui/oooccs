@@ -1,0 +1,10 @@
+{
+  "log_filter": true,
+  "hourly_ads": true,
+  "checkin": true,
+  "scheduled_greeting": true,
+  "auto_startup_ad": true,
+  "auto_startup_messages": true,
+  "blacklist_query": true,
+  "delete_commands": true
+}
